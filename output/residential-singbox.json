@@ -12,9 +12,17 @@
       "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇰🇷 韩国 (South Korea) 02 (家宽) - djkyc",
+      "server": "49.254.204.133",
+      "server_port": 1774,
+      "method": "aes-256-cfb",
+      "password": "1234!@#$"
+    },
+    {
       "type": "vless",
-      "tag": "🇮🇩 印尼 (Indonesia) 02 (移动家宽) - djkyc",
-      "server": "130.94.95.126",
+      "tag": "🇹🇭 泰国 (Thailand) 03 (移动家宽) - djkyc",
+      "server": "130.94.25.12",
       "server_port": 443,
       "uuid": "ed94398f-893f-40c6-b14c-bf02b5f6be16",
       "tls": {
@@ -33,18 +41,6 @@
     },
     {
       "type": "anytls",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - djkyc",
-      "server": "5641sdds.df6h451rh.xin",
-      "server_port": 443,
-      "password": "0324fbc29561",
-      "tls": {
-        "enabled": true,
-        "server_name": "images.ctfassets.net",
-        "insecure": true
-      }
-    },
-    {
-      "type": "anytls",
       "tag": "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - djkyc",
       "server": "ibsdsf.df6h451rh.xin",
       "server_port": 443,
@@ -57,15 +53,23 @@
     },
     {
       "type": "anytls",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - djkyc",
-      "server": "a54ge.df6h451rh.xin",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - djkyc",
+      "server": "5641sdds.df6h451rh.xin",
       "server_port": 443,
       "password": "0324fbc29561",
       "tls": {
         "enabled": true,
-        "server_name": "docs.microsoft.com",
+        "server_name": "images.ctfassets.net",
         "insecure": true
       }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇩🇪 德国 (Germany) 06 (移动家宽) - djkyc",
+      "server": "47.254.128.109",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
     },
     {
       "type": "selector",
@@ -73,10 +77,11 @@
       "outbounds": [
         "auto",
         "🇩🇪 德国 (Germany) 01 (移动家宽) - djkyc",
-        "🇮🇩 印尼 (Indonesia) 02 (移动家宽) - djkyc",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - djkyc",
+        "🇰🇷 韩国 (South Korea) 02 (家宽) - djkyc",
+        "🇹🇭 泰国 (Thailand) 03 (移动家宽) - djkyc",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - djkyc",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - djkyc"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - djkyc",
+        "🇩🇪 德国 (Germany) 06 (移动家宽) - djkyc"
       ]
     },
     {
@@ -84,10 +89,11 @@
       "tag": "auto",
       "outbounds": [
         "🇩🇪 德国 (Germany) 01 (移动家宽) - djkyc",
-        "🇮🇩 印尼 (Indonesia) 02 (移动家宽) - djkyc",
-        "🇭🇰 中国香港 (Hong Kong) 03 (家宽) - djkyc",
+        "🇰🇷 韩国 (South Korea) 02 (家宽) - djkyc",
+        "🇹🇭 泰国 (Thailand) 03 (移动家宽) - djkyc",
         "🇭🇰 中国香港 (Hong Kong) 04 (家宽) - djkyc",
-        "🇹🇼 中国台湾 (Taiwan) 05 (家宽) - djkyc"
+        "🇭🇰 中国香港 (Hong Kong) 05 (家宽) - djkyc",
+        "🇩🇪 德国 (Germany) 06 (移动家宽) - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
