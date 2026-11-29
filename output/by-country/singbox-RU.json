@@ -6,6 +6,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - djkyc",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
       "server": "194.87.69.12",
       "server_port": 18443,
       "method": "aes-256-gcm",
@@ -13,23 +21,67 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
-      "server": "185.189.195.19",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
-      "tls": {
-        "enabled": true,
-        "server_name": "ktbglppbcjbtwbwidu.fcloudservices.site",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
+      "server": "194.26.229.207",
+      "server_port": 2200,
+      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
+      "transport": {
+        "type": "ws",
+        "path": "/v1",
+        "headers": {
+          "Host": "rzd.ru"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
+      "server": "194.26.229.207",
+      "server_port": 4100,
+      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
+      "transport": {
+        "type": "ws",
+        "path": "/v1",
+        "headers": {
+          "Host": "live.ok.ru"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
+      "server": "136.148.83.69",
+      "server_port": 443,
+      "password": "87bb2ac4-b7a1-0001-b11d-2107709ea6cb",
+      "tls": {
+        "enabled": true,
+        "server_name": "szqbx-ru-77dc.my-fade.cloud",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
+      "server": "201.34.129.176",
+      "server_port": 443,
+      "uuid": "e5a80650-1c87-42c8-b10b-688475d05b84",
+      "tls": {
+        "enabled": true,
+        "server_name": "v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
       "server": "200.169.179.233",
       "server_port": 443,
       "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
@@ -49,7 +101,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
       "server": "xssite.webredirect.org",
       "server_port": 443,
       "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
@@ -69,8 +121,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
-      "server": "79.182.70.220",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - djkyc",
+      "server": "194.238.79.86",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
@@ -92,6 +144,29 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - djkyc",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -100,7 +175,12 @@
         "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 05 - djkyc"
+        "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 09 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 10 - djkyc"
       ]
     },
     {
@@ -111,7 +191,12 @@
         "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 05 - djkyc"
+        "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 09 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 10 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

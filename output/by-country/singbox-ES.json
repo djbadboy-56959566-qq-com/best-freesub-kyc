@@ -15,77 +15,13 @@
       "type": "shadowsocks",
       "tag": "🇪🇸 西班牙 (Spain) 02 - djkyc",
       "server": "5.188.181.201",
-      "server_port": 9025,
-      "method": "aes-256-cfb",
-      "password": "XPtzA9sCug3SPR4c"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 03 - djkyc",
-      "server": "5.188.181.201",
-      "server_port": 9020,
-      "method": "aes-256-cfb",
-      "password": "BNmAXXxAHYpTRdzu"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 04 - djkyc",
-      "server": "5.188.181.201",
-      "server_port": 9029,
-      "method": "aes-256-cfb",
-      "password": "dU3DSNS8wYPXzEKw"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 05 - djkyc",
-      "server": "5.188.181.201",
-      "server_port": 9031,
-      "method": "aes-256-cfb",
-      "password": "BwcAUZk8hUFAkDGN"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 06 - djkyc",
-      "server": "5.188.181.201",
-      "server_port": 9042,
-      "method": "aes-256-cfb",
-      "password": "S7KwUu7yBy58S3Ga"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 07 - djkyc",
-      "server": "5.188.181.201",
-      "server_port": 9054,
-      "method": "aes-256-cfb",
-      "password": "VcFuyXvND2yQWSFY"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 08 - djkyc",
-      "server": "5.188.181.201",
-      "server_port": 9040,
-      "method": "aes-256-cfb",
-      "password": "p9z5BVADH2YFs3MN"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 09 - djkyc",
-      "server": "5.188.181.201",
       "server_port": 9030,
       "method": "aes-256-cfb",
       "password": "GeregetR8cvQHzYr"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 10 - djkyc",
-      "server": "5.188.181.201",
-      "server_port": 9005,
-      "method": "aes-256-cfb",
-      "password": "ZET59LF6DvCC8KVt"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 11 - djkyc",
+      "tag": "🇪🇸 西班牙 (Spain) 03 - djkyc",
       "server": "5.188.181.201",
       "server_port": 9003,
       "method": "aes-256-cfb",
@@ -93,7 +29,47 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 12 - djkyc",
+      "tag": "🇪🇸 西班牙 (Spain) 04 - djkyc",
+      "server": "108.181.121.170",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "qItG8SueYQcP"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 05 - djkyc",
+      "server": "5.188.181.201",
+      "server_port": 9025,
+      "method": "aes-256-cfb",
+      "password": "XPtzA9sCug3SPR4c"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 06 - djkyc",
+      "server": "5.188.181.201",
+      "server_port": 9001,
+      "method": "aes-256-cfb",
+      "password": "UkXRsXvR6buDMG2Y"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 07 - djkyc",
+      "server": "5.188.181.201",
+      "server_port": 9037,
+      "method": "aes-256-cfb",
+      "password": "TN2YqghxeFDKZfLU"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 08 - djkyc",
+      "server": "5.188.181.201",
+      "server_port": 9020,
+      "method": "aes-256-cfb",
+      "password": "BNmAXXxAHYpTRdzu"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 09 - djkyc",
       "server": "5.188.181.201",
       "server_port": 9041,
       "method": "aes-256-cfb",
@@ -101,15 +77,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 13 - djkyc",
+      "tag": "🇪🇸 西班牙 (Spain) 10 - djkyc",
       "server": "5.188.181.201",
-      "server_port": 9001,
+      "server_port": 9040,
       "method": "aes-256-cfb",
-      "password": "UkXRsXvR6buDMG2Y"
+      "password": "p9z5BVADH2YFs3MN"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇪🇸 西班牙 (Spain) 11 - djkyc",
+      "server": "5.188.181.201",
+      "server_port": 9019,
+      "method": "aes-256-cfb",
+      "password": "GA9KzeEgvfxNrgmM"
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 14 - djkyc",
+      "tag": "🇪🇸 西班牙 (Spain) 12 - djkyc",
       "server": "212.227.235.66",
       "server_port": 2053,
       "uuid": "06b21aa9-65fe-4896-b0b6-a72182e1ed8a",
@@ -129,39 +113,15 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 15 - djkyc",
-      "server": "108.181.121.170",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "qItG8SueYQcP"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 16 - djkyc",
-      "server": "5.188.181.201",
-      "server_port": 9019,
-      "method": "aes-256-cfb",
-      "password": "GA9KzeEgvfxNrgmM"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 17 - djkyc",
-      "server": "5.188.181.201",
-      "server_port": 9000,
-      "method": "aes-256-cfb",
-      "password": "a3GFYt36Sm82Vys9"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 18 - djkyc",
+      "tag": "🇪🇸 西班牙 (Spain) 13 - djkyc",
       "server": "85.155.226.213",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
-      "password": "R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP"
+      "password": "DVlt-OeAV4RiLMwT9e0T72nnFtMG2W3o"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇪🇸 西班牙 (Spain) 19 - djkyc",
+      "tag": "🇪🇸 西班牙 (Spain) 14 - djkyc",
       "server": "108.181.121.178",
       "server_port": 443,
       "method": "chacha20-ietf-poly1305",
@@ -169,7 +129,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 20 - djkyc",
+      "tag": "🇪🇸 西班牙 (Spain) 15 - djkyc",
       "server": "194.58.60.228",
       "server_port": 443,
       "uuid": "bbbee51e-021e-4e65-ba03-bf7de175116f",
@@ -178,7 +138,7 @@
         "server_name": "node43.lmdscdn.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -193,14 +153,14 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇸 西班牙 (Spain) 21 - djkyc",
-      "server": "196.196.148.90",
+      "tag": "🇪🇸 西班牙 (Spain) 16 - djkyc",
+      "server": "196.196.149.81",
       "server_port": 443,
       "uuid": "4201786b-d99b-4147-a5f0-20d47acddb81",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "7aa271t.es9.h1clayd.click",
+        "server_name": "7aa271t.es1.h1clayd.click",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -232,12 +192,7 @@
         "🇪🇸 西班牙 (Spain) 13 - djkyc",
         "🇪🇸 西班牙 (Spain) 14 - djkyc",
         "🇪🇸 西班牙 (Spain) 15 - djkyc",
-        "🇪🇸 西班牙 (Spain) 16 - djkyc",
-        "🇪🇸 西班牙 (Spain) 17 - djkyc",
-        "🇪🇸 西班牙 (Spain) 18 - djkyc",
-        "🇪🇸 西班牙 (Spain) 19 - djkyc",
-        "🇪🇸 西班牙 (Spain) 20 - djkyc",
-        "🇪🇸 西班牙 (Spain) 21 - djkyc"
+        "🇪🇸 西班牙 (Spain) 16 - djkyc"
       ]
     },
     {
@@ -259,12 +214,7 @@
         "🇪🇸 西班牙 (Spain) 13 - djkyc",
         "🇪🇸 西班牙 (Spain) 14 - djkyc",
         "🇪🇸 西班牙 (Spain) 15 - djkyc",
-        "🇪🇸 西班牙 (Spain) 16 - djkyc",
-        "🇪🇸 西班牙 (Spain) 17 - djkyc",
-        "🇪🇸 西班牙 (Spain) 18 - djkyc",
-        "🇪🇸 西班牙 (Spain) 19 - djkyc",
-        "🇪🇸 西班牙 (Spain) 20 - djkyc",
-        "🇪🇸 西班牙 (Spain) 21 - djkyc"
+        "🇪🇸 西班牙 (Spain) 16 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
