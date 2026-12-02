@@ -12,77 +12,61 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
 - name: 🇬🇧 英国 (United Kingdom) 02 - djkyc
-  server: 142.202.51.22
-  port: 19999
+  server: 57.129.131.200
+  port: 4443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - name: 🇬🇧 英国 (United Kingdom) 03 - djkyc
-  server: 185.176.206.9
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 04 - djkyc
-  server: 141.98.101.179
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧 英国 (United Kingdom) 05 - djkyc
   server: 38.114.120.221
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 (United Kingdom) 06 - djkyc
+- name: 🇬🇧 英国 (United Kingdom) 04 - djkyc
   server: 141.98.101.182
   port: 443
   udp: true
   type: ss
   cipher: aes-128-gcm
   password: shadowsocks
+- name: 🇬🇧 英国 (United Kingdom) 05 - djkyc
+  server: 142.202.51.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 (United Kingdom) 06 - djkyc
+  server: 185.176.206.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 (United Kingdom) 07 - djkyc
-  server: 57.129.131.200
-  port: 4443
-  udp: true
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-- name: 🇬🇧 英国 (United Kingdom) 08 - djkyc
-  server: 141.98.101.178
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: 🇬🇧 英国 (United Kingdom) 09 - djkyc
-  server: 66.163.117.245
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-- name: 🇬🇧 英国 (United Kingdom) 10 - djkyc
-  server: 146.70.46.214
+  server: 146.70.46.199
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 11 - djkyc
-  server: 57.129.132.223
-  port: 80
+- name: 🇬🇧 英国 (United Kingdom) 08 - djkyc
+  server: 146.70.61.18
+  port: 8080
   udp: true
-  type: vless
-  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
-  network: ws
-  ws-opts:
-    path: /vless/
-- name: 🇬🇧 英国 (United Kingdom) 12 - djkyc
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧 英国 (United Kingdom) 09 - djkyc
+  server: 146.70.61.37
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧 英国 (United Kingdom) 10 - djkyc
   server: 51.89.194.151
   port: 2053
   udp: true
@@ -93,8 +77,15 @@ proxies:
     public-key: OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA
     short-id: c36042c276917a43
   servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 13 - djkyc
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 11 - djkyc
+  server: 66.163.117.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+- name: 🇬🇧 英国 (United Kingdom) 12 - djkyc
   server: 136.176.68.34
   port: 443
   udp: true
@@ -107,27 +98,7 @@ proxies:
     short-id: a6040129ad7f4b74
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 14 - djkyc
-  server: 128.254.186.38
-  port: 13337
-  udp: true
-  type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: true
-- name: 🇬🇧 英国 (United Kingdom) 15 - djkyc
-  server: 201.58.133.77
-  port: 443
-  udp: true
-  type: vless
-  uuid: 327487f5-8665-48df-9e76-f1bee6d16557
-  tls: true
-  reality-opts:
-    public-key: zYNnGVEkMFCUR_9NcYeaXfm9A_L-PP6iG2sIIST6S0M
-    short-id: 1ed136481e0ede74
-  servername: 127.0.0.1
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 16 - djkyc
+- name: 🇬🇧 英国 (United Kingdom) 13 - djkyc
   server: 149.7.16.228
   port: 1270
   udp: true
@@ -138,7 +109,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 (United Kingdom) 17 - djkyc
+- name: 🇬🇧 英国 (United Kingdom) 14 - djkyc
   server: 142.202.51.42
   port: 1270
   udp: true
@@ -149,28 +120,36 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇬🇧 英国 (United Kingdom) 15 - djkyc
+  server: 128.254.186.82
+  port: 13337
+  udp: true
+  type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: 127.0.0.1
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 16 - djkyc
+  server: 98.98.142.161
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇬🇧 英国 (United Kingdom) 17 - djkyc
+  server: 146.70.46.214
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇬🇧 英国 (United Kingdom) 18 - djkyc
-  server: 146.70.61.37
+  server: 98.98.207.163
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇬🇧 英国 (United Kingdom) 19 - djkyc
-  server: 146.70.61.18
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 20 - djkyc
-  server: 146.70.46.199
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 21 - djkyc
   server: uk1.connectsuite.org
   port: 443
   udp: true
@@ -183,7 +162,7 @@ proxies:
   network: ws
   ws-opts:
     path: /cdn-cgi/ws
-- name: 🇬🇧 英国 (United Kingdom) 22 - djkyc
+- name: 🇬🇧 英国 (United Kingdom) 20 - djkyc
   server: 193.188.21.253
   port: 14430
   udp: true
@@ -192,53 +171,25 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇬🇧 英国 (United Kingdom) 23 - djkyc
-  server: 57.129.132.223
-  port: 80
+    headers:
+      Host: 193.188.21.253
+- name: 🇬🇧 英国 (United Kingdom) 21 - djkyc
+  server: 213.176.92.168
+  port: 14430
   udp: true
   type: vless
-  uuid: 9e20b04d-5a81-4e16-b421-01e502f0aac6
+  uuid: ba52cc43-700d-4040-9444-29214c98e6e0
   network: ws
   ws-opts:
-    path: /vless/
-- name: 🇬🇧 英国 (United Kingdom) 24 - djkyc
-  server: 31.76.39.214
-  port: 443
-  udp: true
-  type: vless
-  uuid: 06e4106d-7ba1-4a09-8693-c9468da434ca
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: uNL3_EHXan1xpM4dOZDPN46p0hKl33r1KFKXeLkNUzQ
-    short-id: 33d8d13bbf075eda
-  servername: ldepta.shhgang.top
-  client-fingerprint: safari
-- name: 🇬🇧 英国 (United Kingdom) 25 - djkyc
-  server: 98.98.142.161
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 26 - djkyc
-  server: 46.250.250.149
-  port: 2053
-  udp: true
-  type: vless
-  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
-  tls: true
-  reality-opts:
-    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
-    short-id: 1ae3e2a180b2e0f8
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇬🇧 英国 (United Kingdom) 27 - djkyc
-  server: 193.188.21.253
+    path: /vless
+    headers:
+      Host: 213.176.92.168
+- name: 🇬🇧 英国 (United Kingdom) 22 - djkyc
+  server: 213.176.92.168
   port: 10444
   udp: true
   type: vless
-  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  uuid: ba52cc43-700d-4040-9444-29214c98e6e0
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -246,19 +197,29 @@ proxies:
     short-id: 8debcf36f1cc69ff
   servername: video.yandex.ru
   client-fingerprint: safari
-- name: 🇬🇧 英国 (United Kingdom) 28 - djkyc
-  server: 46.250.240.80
-  port: 2053
+- name: 🇬🇧 英国 (United Kingdom) 23 - djkyc
+  server: 57.129.132.223
+  port: 80
   udp: true
   type: vless
-  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  uuid: dbb78c94-9f87-4d7d-b945-2000b60352fd
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇬🇧 英国 (United Kingdom) 24 - djkyc
+  server: 194.147.88.91
+  port: 20116
+  udp: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-    short-id: 3611e663b53177f2
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 29 - djkyc
+    public-key: vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA
+    short-id: c8ac2d3510a3907b
+  servername: betmenvpn.store
+  client-fingerprint: ios
+- name: 🇬🇧 英国 (United Kingdom) 25 - djkyc
   server: 82.202.183.11
   port: 443
   udp: true
@@ -270,7 +231,31 @@ proxies:
     public-key: miAzzpf234iyPJChEahIpLp_VPl9ACPDbJ5ByzRzigI
   servername: smart-api02.burevestnik.io
   client-fingerprint: ios
-- name: 🇬🇧 英国 (United Kingdom) 30 - djkyc
+- name: 🇬🇧 英国 (United Kingdom) 26 - djkyc
+  server: 46.250.250.149
+  port: 2053
+  udp: true
+  type: vless
+  uuid: e7109e79-7211-445a-a8e5-8a2c914bee9c
+  tls: true
+  reality-opts:
+    public-key: zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE
+    short-id: 1ae3e2a180b2e0f8
+  servername: www.cloudflare.com
+  client-fingerprint: edge
+- name: 🇬🇧 英国 (United Kingdom) 27 - djkyc
+  server: 46.250.240.80
+  port: 2053
+  udp: true
+  type: vless
+  uuid: f7fa5a16-1279-46ba-ac18-001b41884080
+  tls: true
+  reality-opts:
+    public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+    short-id: 3611e663b53177f2
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇬🇧 英国 (United Kingdom) 28 - djkyc
   server: 138.124.125.193
   port: 10444
   udp: true
@@ -282,60 +267,20 @@ proxies:
     public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
     short-id: 8debcf36f1cc69ff
   servername: ads.x5.ru
-  client-fingerprint: firefox
-- name: 🇬🇧 英国 (United Kingdom) 31 - djkyc
-  server: 104.18.32.47
-  port: 443
+  client-fingerprint: safari
+- name: 🇬🇧 英国 (United Kingdom) 29 - djkyc
+  server: 193.188.21.253
+  port: 10444
   udp: true
   type: vless
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: 57f7772d-f5d6-4d8f-992d-5fa5e0d6da55
+  flow: xtls-rprx-vision
   tls: true
-  servername: sinavm2.soft10.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
-    headers:
-      Host: sinavm2.soft10.ir
-- name: 🇬🇧 英国 (United Kingdom) 32 - djkyc
-  server: cdn7.salamfox.ir
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7ee5caea-99d1-4789-b554-bd60eca242a3
-  tls: true
-  servername: cdn7.salamfox.ir
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /7ee5caea-99d1-4789-b554-bd60eca242a3
-    headers:
-      Host: cdn7.salamfox.ir
-- name: 🇬🇧 英国 (United Kingdom) 33 - djkyc
-  server: 94.156.250.148
-  port: 7001
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-- name: 🇬🇧 英国 (United Kingdom) 34 - djkyc
-  server: 98.98.207.163
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇬🇧 英国 (United Kingdom) 35 - djkyc
-  server: 213.176.92.168
-  port: 14430
-  udp: true
-  type: vless
-  uuid: ba52cc43-700d-4040-9444-29214c98e6e0
-  network: ws
-  ws-opts:
-    path: /vless
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  servername: video.yandex.ru
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -370,12 +315,6 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 27 - djkyc
   - 🇬🇧 英国 (United Kingdom) 28 - djkyc
   - 🇬🇧 英国 (United Kingdom) 29 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 30 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 31 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 32 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 33 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 34 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 35 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -410,11 +349,5 @@ proxy-groups:
   - 🇬🇧 英国 (United Kingdom) 27 - djkyc
   - 🇬🇧 英国 (United Kingdom) 28 - djkyc
   - 🇬🇧 英国 (United Kingdom) 29 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 30 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 31 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 32 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 33 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 34 - djkyc
-  - 🇬🇧 英国 (United Kingdom) 35 - djkyc
 rules:
 - MATCH,PROXIES

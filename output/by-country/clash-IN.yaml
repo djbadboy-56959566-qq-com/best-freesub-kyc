@@ -5,25 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 (India) 01 - djkyc
-  server: 64.227.160.216
-  port: 12502
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: Kjg1G8DFYQoxLm0wrHKjZQunu1J6ryoH
-- name: 🇮🇳 印度 (India) 02 - djkyc
-  server: 178.212.35.198
-  port: 443
+  server: 187.127.191.9
+  port: 8443
   udp: true
   type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
   tls: true
   reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇮🇳 印度 (India) 03 - djkyc
+    public-key: 12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM
+  servername: ftp.debian.org
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ftp.debian.org
+- name: 🇮🇳 印度 (India) 02 - djkyc
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -34,7 +29,7 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 04 - djkyc
+- name: 🇮🇳 印度 (India) 03 - djkyc
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -46,16 +41,25 @@ proxies:
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇮🇳 印度 (India) 05 - djkyc
-  server: 185.67.126.88
+- name: 🇮🇳 印度 (India) 04 - djkyc
+  server: in.smrtai.top
   port: 443
   udp: true
   type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
   tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 (India) 05 - djkyc
+  server: 172.105.39.124
+  port: 7002
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
 - name: 🇮🇳 印度 (India) 06 - djkyc
   server: 13.140.74.242
   port: 443

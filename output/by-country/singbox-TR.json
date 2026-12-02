@@ -6,6 +6,29 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - djkyc",
+      "server": "64.49.13.137",
+      "server_port": 1080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - djkyc",
+      "server": "still-bar-5702.vpnetwork3567.workers.dev",
+      "server_port": 443,
+      "uuid": "963A4918-A630-29DA-A873-093CDF8AD784",
+      "tls": {
+        "enabled": true,
+        "server_name": "still-bar-5702.vpnetwork3567.workers.dev",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - djkyc",
       "server": "tr.subscriptionservice.ir",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
@@ -13,22 +36,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - djkyc",
-      "server": "37.221.76.116",
-      "server_port": 2090,
-      "uuid": "f131d292-d3c2-42b3-bcea-f9712c31b303",
+      "tag": "🇹🇷 土耳其 (Turkey) 04 - djkyc",
+      "server": "37.221.76.117",
+      "server_port": 2093,
+      "uuid": "8b7a8f61-74c0-491f-bbba-ea153edb1a4b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk",
-          "short_id": "bb472a184677af64"
+          "public_key": "C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM",
+          "short_id": "8a9725533854a7e8"
         }
       }
     },
@@ -38,7 +61,9 @@
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - djkyc",
-        "🇹🇷 土耳其 (Turkey) 02 - djkyc"
+        "🇹🇷 土耳其 (Turkey) 02 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 03 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 04 - djkyc"
       ]
     },
     {
@@ -46,7 +71,9 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - djkyc",
-        "🇹🇷 土耳其 (Turkey) 02 - djkyc"
+        "🇹🇷 土耳其 (Turkey) 02 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 03 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 04 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

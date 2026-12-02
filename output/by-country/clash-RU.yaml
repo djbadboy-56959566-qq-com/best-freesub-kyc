@@ -5,42 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - djkyc
-  server: 130.49.189.158
-  port: 43558
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
-- name: 🇷🇺 俄罗斯 (Russia) 02 - djkyc
-  server: 194.87.69.12
-  port: 18443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: 5mKjXAGrliIAlYwWDeFzkCEMIgQdFQLe
-- name: 🇷🇺 俄罗斯 (Russia) 03 - djkyc
-  server: xinnusvpn.duckdns.org
-  port: 8443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xinnusvpn.duckdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /wsnl
-    headers:
-      Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 04 - djkyc
-  server: 185.22.152.168
-  port: 18443
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: NTiHBg64fsY8u8DbGrtypD9gPGSL386p
-- name: 🇷🇺 俄罗斯 (Russia) 05 - djkyc
   server: 194.26.229.207
   port: 4100
   udp: true
@@ -51,7 +15,7 @@ proxies:
     path: /v1
     headers:
       Host: live.ok.ru
-- name: 🇷🇺 俄罗斯 (Russia) 06 - djkyc
+- name: 🇷🇺 俄罗斯 (Russia) 02 - djkyc
   server: 194.26.229.207
   port: 2200
   udp: true
@@ -62,6 +26,54 @@ proxies:
     path: /v1
     headers:
       Host: rzd.ru
+- name: 🇷🇺 俄罗斯 (Russia) 03 - djkyc
+  server: 136.148.83.71
+  port: 443
+  udp: true
+  type: vless
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: wccfu-ru-79dc.my-fade.cloud
+  skip-cert-verify: false
+  client-fingerprint: ios
+- name: 🇷🇺 俄罗斯 (Russia) 04 - djkyc
+  server: 147.45.175.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
+  tls: true
+  servername: xsru1.ddnsfree.com
+  skip-cert-verify: false
+  client-fingerprint: ios
+  network: grpc
+  grpc-opts:
+    grpc-service-name: grpc-ru
+- name: 🇷🇺 俄罗斯 (Russia) 05 - djkyc
+  server: 201.24.116.192
+  port: 443
+  udp: true
+  type: vless
+  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  tls: true
+  servername: vps3.nemnogogo.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 🇷🇺 俄罗斯 (Russia) 06 - djkyc
+  server: 195.206.235.232
+  port: 443
+  udp: true
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
+  reality-opts:
+    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
+    short-id: 361d0dd59c70516f
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: random
 - name: 🇷🇺 俄罗斯 (Russia) 07 - djkyc
   server: 212.233.90.78
   port: 443
@@ -76,186 +88,6 @@ proxies:
   servername: birch-ledger.justext.space
   client-fingerprint: edge
 - name: 🇷🇺 俄罗斯 (Russia) 08 - djkyc
-  server: 200.169.179.233
-  port: 443
-  udp: true
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-  tls: true
-  servername: vps3.nemnogogo.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇷🇺 俄罗斯 (Russia) 09 - djkyc
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: srv-17e124
-  skip-cert-verify: true
-- name: 🇷🇺 俄罗斯 (Russia) 10 - djkyc
-  server: 201.34.129.176
-  port: 443
-  udp: true
-  type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  tls: true
-  servername: v3.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v3-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 11 - djkyc
-  server: 201.34.129.176
-  port: 8443
-  udp: true
-  type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  tls: true
-  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v18-tiraru-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 12 - djkyc
-  server: 136.148.83.69
-  port: 443
-  udp: true
-  type: vless
-  uuid: 666821a2-5c3d-0001-a56f-5a3a562d7324
-  tls: true
-  servername: szqbx-ru-77dc.my-fade.cloud
-  skip-cert-verify: false
-  client-fingerprint: qq
-- name: 🇷🇺 俄罗斯 (Russia) 13 - djkyc
-  server: 188.130.233.145
-  port: 8504
-  udp: true
-  type: vless
-  uuid: cfa3db8f-198c-49d4-94ef-ac778c34879c
-  flow: xtls-rprx-vision
-  tls: true
-  servername: fasile.karzino-connected.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 14 - djkyc
-  server: 159.194.197.39
-  port: 8443
-  udp: true
-  type: vless
-  uuid: f292f543-0e0c-4e36-9b38-970c50dac445
-  tls: true
-  servername: v17.bebebera.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v17-bebebera-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 15 - djkyc
-  server: 83.141.70.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
-    short-id: 8b8dd8a1c0c468d3
-  servername: ch.primarymaster.online
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 (Russia) 16 - djkyc
-  server: xsru1.ddnsfree.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: c90395e6-2140-47ad-a54d-9b166729d3ef
-  tls: true
-  servername: xsru1.ddnsfree.com
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc-ru
-- name: 🇷🇺 俄罗斯 (Russia) 17 - djkyc
-  server: 104.171.135.229
-  port: 443
-  udp: true
-  type: vless
-  uuid: 06ec3898-f952-52a5-8547-51ae1e6f0a62
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
-  servername: absolute-disaster.org
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 18 - djkyc
-  server: 104.171.135.229
-  port: 443
-  udp: true
-  type: vless
-  uuid: Fluffy_VPN-Oth8rOq3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
-  servername: absolute-disaster.org
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 19 - djkyc
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 20 - djkyc
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 21 - djkyc
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  network: grpc
-  grpc-opts:
-    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-- name: 🇷🇺 俄罗斯 (Russia) 22 - djkyc
-  server: 194.156.117.6
-  port: 443
-  udp: true
-  type: vless
-  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-  tls: true
-  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 (Russia) 23 - djkyc
   server: 159.194.229.179
   port: 443
   udp: true
@@ -267,34 +99,7 @@ proxies:
     public-key: zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno
     short-id: '00000000'
   servername: static.rutube.ru
-  client-fingerprint: safari
-- name: 🇷🇺 俄罗斯 (Russia) 24 - djkyc
-  server: 79.182.70.232
-  port: 443
-  udp: true
-  type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  tls: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 25 - djkyc
-  server: 95.129.236.117
-  port: 443
-  udp: true
-  type: vless
-  uuid: 77998cc6-8a4d-4251-b974-ebff48a84c4d
-  tls: true
-  servername: cdn.dash.gearmonster.org
-  skip-cert-verify: false
-  client-fingerprint: safari
-  network: ws
-  ws-opts:
-    path: /edge/node8/push
-    headers:
-      Host: cdn.dash.gearmonster.org
+  client-fingerprint: edge
 proxy-groups:
 - name: PROXIES
   type: select
@@ -308,23 +113,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 07 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 08 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 09 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 10 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 11 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 12 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 13 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 14 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 15 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 16 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 17 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 18 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 19 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 20 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 21 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 22 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 23 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 24 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 25 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -338,22 +126,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 07 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 08 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 09 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 10 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 11 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 12 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 13 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 14 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 15 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 16 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 17 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 18 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 19 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 20 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 21 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 22 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 23 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 24 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 25 - djkyc
 rules:
 - MATCH,PROXIES

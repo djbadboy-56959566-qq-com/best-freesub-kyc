@@ -5,25 +5,44 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 (Turkey) 01 - djkyc
+  server: 64.49.13.137
+  port: 1080
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: CYj_TuJSAfdZY6WJhlhM_q2oQQq9wjIR
+- name: 🇹🇷 土耳其 (Turkey) 02 - djkyc
+  server: still-bar-5702.vpnetwork3567.workers.dev
+  port: 443
+  udp: true
+  type: vless
+  uuid: 963A4918-A630-29DA-A873-093CDF8AD784
+  tls: true
+  servername: still-bar-5702.vpnetwork3567.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇹🇷 土耳其 (Turkey) 03 - djkyc
   server: tr.subscriptionservice.ir
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: lZZzfo1mqH7PqnloAogdi2XBhlgiofMy
-- name: 🇹🇷 土耳其 (Turkey) 02 - djkyc
-  server: 37.221.76.116
-  port: 2090
+- name: 🇹🇷 土耳其 (Turkey) 04 - djkyc
+  server: 37.221.76.117
+  port: 2093
   udp: true
   type: vless
-  uuid: f131d292-d3c2-42b3-bcea-f9712c31b303
+  uuid: 8b7a8f61-74c0-491f-bbba-ea153edb1a4b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: qBobe6KSNkFLqTPCffcJo0nXgxy-3JKru9WRqY9rkjk
-    short-id: bb472a184677af64
+    public-key: C_GA8wVjeLmyqLK6em5OHn4WPlsbndA-RyvyNU1aGFM
+    short-id: 8a9725533854a7e8
   servername: www.apple.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +50,8 @@ proxy-groups:
   - AUTO
   - 🇹🇷 土耳其 (Turkey) 01 - djkyc
   - 🇹🇷 土耳其 (Turkey) 02 - djkyc
+  - 🇹🇷 土耳其 (Turkey) 03 - djkyc
+  - 🇹🇷 土耳其 (Turkey) 04 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +59,7 @@ proxy-groups:
   proxies:
   - 🇹🇷 土耳其 (Turkey) 01 - djkyc
   - 🇹🇷 土耳其 (Turkey) 02 - djkyc
+  - 🇹🇷 土耳其 (Turkey) 03 - djkyc
+  - 🇹🇷 土耳其 (Turkey) 04 - djkyc
 rules:
 - MATCH,PROXIES
