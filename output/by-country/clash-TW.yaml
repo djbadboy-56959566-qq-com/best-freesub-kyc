@@ -10,17 +10,33 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
+  sni: t.me
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 02 - djkyc
-  server: 160.187.100.109
-  port: 443
+  server: ddrr1.tube-cat.com
+  port: 28478
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 'off'
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.tw2.cat.bilibili.com
   skip-cert-verify: true
 - name: 🇹🇼 中国台湾 (Taiwan) 03 - djkyc
+  server: 218.33.111.31
+  port: 59188
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.tw3.cat.bilibili.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 04 - djkyc
+  server: ddrr1.tube-cat.com
+  port: 27353
+  udp: true
+  type: trojan
+  password: d7563108-615c-4338-a7bd-77f359869a4a
+  sni: r.tw2.cat.bilibili.com
+  skip-cert-verify: true
+- name: 🇹🇼 中国台湾 (Taiwan) 05 - djkyc
   server: 156.245.236.104
   port: 59317
   udp: true
@@ -29,6 +45,14 @@ proxies:
   network: ws
   ws-opts:
     path: /adac6223
+- name: 🇹🇼 中国台湾 (Taiwan) 06 - djkyc
+  server: vpn-tw-002.fastervpn.world
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +61,9 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 - djkyc
   - 🇹🇼 中国台湾 (Taiwan) 02 - djkyc
   - 🇹🇼 中国台湾 (Taiwan) 03 - djkyc
+  - 🇹🇼 中国台湾 (Taiwan) 04 - djkyc
+  - 🇹🇼 中国台湾 (Taiwan) 05 - djkyc
+  - 🇹🇼 中国台湾 (Taiwan) 06 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -45,5 +72,8 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 01 - djkyc
   - 🇹🇼 中国台湾 (Taiwan) 02 - djkyc
   - 🇹🇼 中国台湾 (Taiwan) 03 - djkyc
+  - 🇹🇼 中国台湾 (Taiwan) 04 - djkyc
+  - 🇹🇼 中国台湾 (Taiwan) 05 - djkyc
+  - 🇹🇼 中国台湾 (Taiwan) 06 - djkyc
 rules:
 - MATCH,PROXIES

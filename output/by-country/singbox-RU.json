@@ -6,6 +6,27 @@
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - djkyc",
+      "server": "145.249.109.248",
+      "server_port": 443,
+      "uuid": "85efb161-05b3-4329-a061-4a9acf11cd0c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mcsp.67resserv67.info",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "gM_rANbedeIHB3Y1ltLG60xS1i2TuYt0PKgAgC1TzR4",
+          "short_id": "29455a3a790acbd0"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
       "server": "194.26.229.207",
       "server_port": 4100,
       "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
@@ -19,10 +40,58 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
+      "server": "176.114.83.136",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "qmhqtjkrnwqriwdqek.fcloudservices.site",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
+      "server": "201.24.116.192",
+      "server_port": 443,
+      "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+      "tls": {
+        "enabled": true,
+        "server_name": "vps3.nemnogogo.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "mobile.api.Event"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
+      "server": "147.45.175.81",
+      "server_port": 443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+      "tls": {
+        "enabled": true,
+        "server_name": "xssite.webredirect.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc-ru"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
       "server": "194.26.229.207",
       "server_port": 2200,
-      "uuid": "026ecbd6-2838-40f6-b530-d2c303c4f629",
+      "uuid": "f2d2907c-1d74-43eb-8fd2-fc55dfd92427",
       "transport": {
         "type": "ws",
         "path": "/v1",
@@ -33,64 +102,95 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
-      "server": "136.148.83.71",
-      "server_port": 443,
-      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
+      "server": "78.159.246.83",
+      "server_port": 445,
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
       "tls": {
         "enabled": true,
-        "server_name": "wccfu-ru-79dc.my-fade.cloud",
-        "insecure": false,
+        "server_name": "passport.yandex.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
-      "server": "147.45.175.81",
-      "server_port": 443,
-      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
-      "tls": {
-        "enabled": true,
-        "server_name": "xsru1.ddnsfree.com",
-        "insecure": false,
-        "utls": {
+          "fingerprint": "safari"
+        },
+        "reality": {
           "enabled": true,
-          "fingerprint": "ios"
+          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+          "short_id": ""
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "grpc-ru"
+        "service_name": "grpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
-      "server": "201.24.116.192",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
+      "server": "159.194.229.179",
       "server_port": 443,
-      "uuid": "38308ff1-5aa9-494f-a25a-0f2870d56b3e",
+      "uuid": "de541dcc-653b-42a9-9609-ce3646cb81d1",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "vps3.nemnogogo.com",
-        "insecure": false,
+        "server_name": "static.rutube.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
+          "short_id": "00000000"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "mobile.api.Event"
       }
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
-      "server": "195.206.235.232",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - djkyc",
+      "server": "83.141.70.167",
+      "server_port": 443,
+      "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "ch.primarymaster.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY",
+          "short_id": "8b8dd8a1c0c468d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 10 - djkyc",
+      "server": "130.49.189.146",
+      "server_port": 443,
+      "uuid": "ab92c3c2-8ffa-4818-a54b-d901b00e348b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "sklad-zapchastey.autorazbor.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU",
+          "short_id": "6ba85179"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 11 - djkyc",
+      "server": "79.182.70.232",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
@@ -109,7 +209,130 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
+      "tag": "🇷🇺 俄罗斯 (Russia) 12 - djkyc",
+      "server": "194.87.45.100",
+      "server_port": 443,
+      "uuid": "ab92c3c2-8ffa-4818-a54b-d901b00e348b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "documentary-soundtrack-2022.poiskfilma.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU",
+          "short_id": "6ba85179"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 13 - djkyc",
+      "server": "91.215.43.114",
+      "server_port": 443,
+      "uuid": "774c9b17-929d-464a-bff6-08fa22cc5742",
+      "tls": {
+        "enabled": true,
+        "server_name": "session.stream-stars.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd",
+        "headers": {
+          "Host": "session.stream-stars.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 14 - djkyc",
+      "server": "91.215.43.114",
+      "server_port": 443,
+      "uuid": "774c9b17-929d-464a-bff6-08fa22cc5742",
+      "transport": {
+        "type": "ws",
+        "path": "/gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bdsecurity=tls",
+        "headers": {
+          "Host": "session.stream-stars.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 15 - djkyc",
+      "server": "91.215.43.114",
+      "server_port": 443,
+      "uuid": "774c9b17-929d-464a-bff6-08fa22cc5742",
+      "tls": {
+        "enabled": true,
+        "server_name": "session.stream-stars.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd",
+        "headers": {
+          "Host": "session.stream-stars.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 16 - djkyc",
+      "server": "95.129.236.239",
+      "server_port": 443,
+      "uuid": "77998cc6-8a4d-4251-b974-ebff48a84c4d",
+      "tls": {
+        "enabled": true,
+        "server_name": "content-iv1k.login.opendns.stream",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/sock/relay/007f9c12e265",
+        "headers": {
+          "Host": "content-iv1k.login.opendns.stream"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 17 - djkyc",
+      "server": "78.159.240.11",
+      "server_port": 445,
+      "uuid": "37af0181-5598-4aad-a040-d926bcb65757",
+      "tls": {
+        "enabled": true,
+        "server_name": "passport.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA",
+          "short_id": ""
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 18 - djkyc",
       "server": "212.233.90.78",
       "server_port": 443,
       "uuid": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
@@ -119,7 +342,7 @@
         "server_name": "birch-ledger.justext.space",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -130,22 +353,22 @@
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
-      "server": "159.194.229.179",
+      "tag": "🇷🇺 俄罗斯 (Russia) 19 - djkyc",
+      "server": "212.233.90.78",
       "server_port": 443,
-      "uuid": "de541dcc-653b-42a9-9609-ce3646cb81d1",
+      "uuid": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "static.rutube.ru",
+        "server_name": "birch-ledger.justext.space",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
-          "short_id": "00000000"
+          "public_key": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
+          "short_id": "2c6df23e"
         }
       }
     },
@@ -161,7 +384,18 @@
         "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 08 - djkyc"
+        "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 09 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 10 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 11 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 12 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 13 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 14 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 15 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 16 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 17 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 18 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 19 - djkyc"
       ]
     },
     {
@@ -175,7 +409,18 @@
         "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 08 - djkyc"
+        "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 09 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 10 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 11 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 12 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 13 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 14 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 15 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 16 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 17 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 18 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 19 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

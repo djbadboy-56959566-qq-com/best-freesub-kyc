@@ -11,25 +11,49 @@
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3",
+        "server_name": "t.me",
         "insecure": true
       }
     },
     {
-      "type": "hysteria2",
+      "type": "trojan",
       "tag": "🇹🇼 中国台湾 (Taiwan) 02 - djkyc",
-      "server": "160.187.100.109",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "server": "ddrr1.tube-cat.com",
+      "server_port": 28478,
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
       "tls": {
         "enabled": true,
-        "server_name": "off",
+        "server_name": "r.tw2.cat.bilibili.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - djkyc",
+      "server": "218.33.111.31",
+      "server_port": 59188,
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "r.tw3.cat.bilibili.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - djkyc",
+      "server": "ddrr1.tube-cat.com",
+      "server_port": 27353,
+      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
+      "tls": {
+        "enabled": true,
+        "server_name": "r.tw2.cat.bilibili.com",
         "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - djkyc",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - djkyc",
       "server": "156.245.236.104",
       "server_port": 59317,
       "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
@@ -39,13 +63,28 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - djkyc",
+      "server": "vpn-tw-002.fastervpn.world",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1",
+        "insecure": true
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇼 中国台湾 (Taiwan) 01 - djkyc",
         "🇹🇼 中国台湾 (Taiwan) 02 - djkyc",
-        "🇹🇼 中国台湾 (Taiwan) 03 - djkyc"
+        "🇹🇼 中国台湾 (Taiwan) 03 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 04 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 05 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 06 - djkyc"
       ]
     },
     {
@@ -54,7 +93,10 @@
       "outbounds": [
         "🇹🇼 中国台湾 (Taiwan) 01 - djkyc",
         "🇹🇼 中国台湾 (Taiwan) 02 - djkyc",
-        "🇹🇼 中国台湾 (Taiwan) 03 - djkyc"
+        "🇹🇼 中国台湾 (Taiwan) 03 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 04 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 05 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 06 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
