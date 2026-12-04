@@ -5,13 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - djkyc
-  server: sclass-01.catcat321.com
-  port: 20169
+  server: aisplay.ais.co.th
+  port: 80
   udp: true
-  type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: hk.catxstar.com
-  skip-cert-verify: false
+  type: vless
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
+  network: ws
+  ws-opts:
+    path: /zaya
+    headers:
+      Host: d18hybc8il36ui.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select

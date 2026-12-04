@@ -17,38 +17,6 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇮🇳 印度 (India) 02 - djkyc
-  server: sclass-00.catcat321.com
-  port: 20174
-  udp: true
-  type: trojan
-  password: d7563108-615c-4338-a7bd-77f359869a4a
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-- name: 🇮🇳 印度 (India) 03 - djkyc
-  server: in.smrtai.top
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-  tls: true
-  reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇮🇳 印度 (India) 04 - djkyc
-  server: xray-dmr3b3hy-calm-maple-7.cloady.io
-  port: 443
-  udp: true
-  type: vless
-  uuid: 06a5afa1-2bbc-a5d1-1770-becd1089c636
-  tls: true
-  servername: xray-dmr3b3hy-calm-maple-7.cloady.io
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /0175469f14317d82
-- name: 🇮🇳 印度 (India) 05 - djkyc
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -59,17 +27,65 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- name: 🇮🇳 印度 (India) 06 - djkyc
-  server: 152.67.8.205
-  port: 80
+- name: 🇮🇳 印度 (India) 03 - djkyc
+  server: notifydeal.newbuzideas.org
+  port: 443
   udp: true
-  type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 71a1532b-9c52-0003-a4fc-198b4c716710
+  tls: true
+  servername: notifydeal.newbuzideas.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
   network: ws
   ws-opts:
-    path: /
+    path: /media/ws/
+- name: 🇮🇳 印度 (India) 04 - djkyc
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  port: 443
+  udp: true
+  type: vless
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  tls: true
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /c54a815e676d9acc
+- name: 🇮🇳 印度 (India) 05 - djkyc
+  server: wallweb1.shipzo.tech
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4735a740-a86d-428d-aeee-95e2e14c238d
+  tls: true
+  servername: wallweb1.shipzo.tech
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb1.shipzo.tech
+- name: 🇮🇳 印度 (India) 06 - djkyc
+  server: 178.212.35.198
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  tls: true
+  reality-opts:
+    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+    short-id: 6bdc8320
+  servername: www.cloudflare.com
+  client-fingerprint: random
+- name: 🇮🇳 印度 (India) 07 - djkyc
+  server: 172.105.39.124
+  port: 7002
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
 proxy-groups:
 - name: PROXIES
   type: select
@@ -81,6 +97,7 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - djkyc
   - 🇮🇳 印度 (India) 05 - djkyc
   - 🇮🇳 印度 (India) 06 - djkyc
+  - 🇮🇳 印度 (India) 07 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -92,5 +109,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 04 - djkyc
   - 🇮🇳 印度 (India) 05 - djkyc
   - 🇮🇳 印度 (India) 06 - djkyc
+  - 🇮🇳 印度 (India) 07 - djkyc
 rules:
 - MATCH,PROXIES

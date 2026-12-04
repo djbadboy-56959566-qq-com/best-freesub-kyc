@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - djkyc
-  server: 104.17.210.74
+  server: 188.114.97.3
   port: 443
   udp: true
   type: vless
@@ -20,62 +20,63 @@ proxies:
     headers:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 02 - djkyc
-  server: 104.17.210.74
+  server: 188.114.97.3
   port: 443
   udp: true
   type: vless
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  uuid: 72f10005-8849-4072-b081-db3258c1350f
   tls: true
-  servername: jp3.yohototo.top
+  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
   skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /
     headers:
-      Host: jp3.yohototo.top
+      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
 - name: 🌐 其他地区 (Other) 03 - djkyc
-  server: 104.19.9.47
-  port: 2052
+  server: 188.114.97.3
+  port: 443
   udp: true
   type: vless
-  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  uuid: 72f10005-8849-4072-b081-db3258c1350f
+  tls: true
+  servername: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /rain1226
+    path: /
     headers:
-      Host: eu02.123450908.xyz
+      Host: xa6jgykbpcfy6na3tt4zeefsquy2x5kank9hmzdqieofbqkbv3kukzmdfsssaaa.b5mq1ob64b.workers.dev
 - name: 🌐 其他地区 (Other) 04 - djkyc
-  server: 188.114.96.3
+  server: 188.114.97.3
   port: 443
   udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
   tls: true
-  servername: vmess.lbw666.dpdns.org
+  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
   skip-cert-verify: false
+  client-fingerprint: qq
   network: ws
   ws-opts:
-    path: /ws
+    path: 'telegram channel : @pandavpntc'
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
 - name: 🌐 其他地区 (Other) 05 - djkyc
-  server: cf.0sm.com
+  server: 188.114.97.3
   port: 443
   udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: e7727c1e-c5a7-4810-b31a-2eeb22f95d6d
   tls: true
-  servername: vmess.lbw666.dpdns.org
+  servername: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ws
+    path: /telegram+channel+:+@pandavpntc
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: kjjwrmfezmelh9amswcvmuscxxuuqdzzgw9khj7cfgcp59yju9edrihsssssss6.oh7mn.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select

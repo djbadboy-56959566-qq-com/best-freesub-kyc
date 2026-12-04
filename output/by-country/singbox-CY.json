@@ -6,21 +6,63 @@
     {
       "type": "vless",
       "tag": "🇨🇾 塞浦路斯 (Cyprus) 01 - djkyc",
-      "server": "45.92.143.2",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "f309e0t.fi24.h1clayd.shop",
+        "server_name": "storage.yandexcloud.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "tZoiwNSZeaVBoLJJcXe9A-GzCtbvU95fKkAJLc0vrgU",
-          "short_id": "6fddab1e1e358290"
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇾 塞浦路斯 (Cyprus) 02 - djkyc",
+      "server": "df1fa7t.fi6.hopnode.icu",
+      "server_port": 443,
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "df1fa7t.fi6.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4",
+          "short_id": "371542a1abe2b9f7"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇾 塞浦路斯 (Cyprus) 03 - djkyc",
+      "server": "6a51dft.fi15.nodegate.club",
+      "server_port": 443,
+      "uuid": "7789434d-eaf7-46f6-9105-0875980204b6",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "6a51dft.fi15.nodegate.club",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "MyAn98YQU4hrxxDWZfdmgqlpidVHSdkPPqNME6sIeFE",
+          "short_id": "6a4db4376b11b723"
         }
       }
     },
@@ -29,14 +71,18 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇾 塞浦路斯 (Cyprus) 01 - djkyc"
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - djkyc",
+        "🇨🇾 塞浦路斯 (Cyprus) 02 - djkyc",
+        "🇨🇾 塞浦路斯 (Cyprus) 03 - djkyc"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇾 塞浦路斯 (Cyprus) 01 - djkyc"
+        "🇨🇾 塞浦路斯 (Cyprus) 01 - djkyc",
+        "🇨🇾 塞浦路斯 (Cyprus) 02 - djkyc",
+        "🇨🇾 塞浦路斯 (Cyprus) 03 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
