@@ -5,20 +5,46 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇪 阿联酋 (UAE) 01 - djkyc
-  server: 151.241.19.36
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇦🇪 阿联酋 (UAE) 02 - djkyc
   server: 151.241.19.29
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇦🇪 阿联酋 (UAE) 02 - djkyc
+  server: 151.241.19.36
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03 - djkyc
+  server: 217.60.147.54
+  port: 443
+  udp: true
+  type: vless
+  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
+  tls: true
+  servername: 217.60.147.54
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇦🇪 阿联酋 (UAE) 04 - djkyc
+  server: vde.b.qaz.it.com
+  port: 9543
+  udp: true
+  type: vless
+  uuid: 1863d809-4d9e-4b5b-bbdf-7b3ed14aaf56
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 (UAE) 05 - djkyc
   server: 95.174.68.188
   port: 14430
   udp: true
@@ -27,8 +53,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-- name: 🇦🇪 阿联酋 (UAE) 04 - djkyc
-  server: 84.235.244.108
+- name: 🇦🇪 阿联酋 (UAE) 06 - djkyc
+  server: uae.unixzone.us
   port: 22573
   udp: true
   type: vless
@@ -36,8 +62,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-    headers:
-      Host: uae.unixzone.us
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,6 +71,8 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - djkyc
   - 🇦🇪 阿联酋 (UAE) 03 - djkyc
   - 🇦🇪 阿联酋 (UAE) 04 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 05 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 06 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,5 +82,7 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 02 - djkyc
   - 🇦🇪 阿联酋 (UAE) 03 - djkyc
   - 🇦🇪 阿联酋 (UAE) 04 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 05 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 06 - djkyc
 rules:
 - MATCH,PROXIES

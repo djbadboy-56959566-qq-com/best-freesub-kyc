@@ -26,6 +26,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇷 巴西 (Brazil) 03 - djkyc
+  server: 89.208.210.17
+  port: 2105
+  udp: true
+  type: vless
+  uuid: 396c8904-49bf-4d4f-828e-ce86298e19f6
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI
+    short-id: 11f303a9ff001d7c
+  servername: 83df0a.relay-edge.net
+  client-fingerprint: qq
 proxy-groups:
 - name: PROXIES
   type: select
@@ -33,6 +46,7 @@ proxy-groups:
   - AUTO
   - 🇧🇷 巴西 (Brazil) 01 - djkyc
   - 🇧🇷 巴西 (Brazil) 02 - djkyc
+  - 🇧🇷 巴西 (Brazil) 03 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -40,5 +54,6 @@ proxy-groups:
   proxies:
   - 🇧🇷 巴西 (Brazil) 01 - djkyc
   - 🇧🇷 巴西 (Brazil) 02 - djkyc
+  - 🇧🇷 巴西 (Brazil) 03 - djkyc
 rules:
 - MATCH,PROXIES
