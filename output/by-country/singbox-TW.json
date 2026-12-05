@@ -4,46 +4,101 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 01 - djkyc",
-      "server": "160.187.100.109",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "160.187.100.109",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 02 - djkyc",
-      "server": "103.115.109.49",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "103.115.109.49",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - djkyc",
-      "server": "dog-tw.kunlun01dns.com",
-      "server_port": 21037,
-      "uuid": "9464ca40-dd75-3742-a628-d931a9f413b2",
-      "security": "auto"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - djkyc",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 01 - djkyc",
       "server": "156.245.236.104",
       "server_port": 59317,
       "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
       "transport": {
         "type": "ws",
         "path": "/adac6223"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 02 - djkyc",
+      "server": "103.246.219.152",
+      "server_port": 443,
+      "uuid": "6a4fde6c-9cb9-4f5f-a6c2-ce41c61b4a35",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QvpHpeq4FcHS76UCgy4-jldhWGJZOCbAn_Z7aWRCyTg",
+          "short_id": "5524f861c3b5d537"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 03 - djkyc",
+      "server": "103.115.109.49",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https:",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 04 - djkyc",
+      "server": "160.187.100.109",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "off",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 05 - djkyc",
+      "server": "hp.cpminig.com",
+      "server_port": 443,
+      "uuid": "725704a8-9fac-4151-9457-54aa81791643",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.pts.org.tw",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "v5Sy2Fkl0If1zrxGtwlPb5u8jQ3tzaI1HXhqsu0_8zs",
+          "short_id": "655bfcf5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇼 中国台湾 (Taiwan) 06 - djkyc",
+      "server": "202.160.76.247",
+      "server_port": 51121,
+      "uuid": "027b3aee-845e-4885-a213-f4b3dedf2635",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "m4-SEGMumgfL6cwukmKZsJDg4EGRJfh4I6ZOJ3BL-zg",
+          "short_id": "8a27f139"
+        }
       }
     },
     {
@@ -54,7 +109,9 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - djkyc",
         "🇹🇼 中国台湾 (Taiwan) 02 - djkyc",
         "🇹🇼 中国台湾 (Taiwan) 03 - djkyc",
-        "🇹🇼 中国台湾 (Taiwan) 04 - djkyc"
+        "🇹🇼 中国台湾 (Taiwan) 04 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 05 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 06 - djkyc"
       ]
     },
     {
@@ -64,7 +121,9 @@
         "🇹🇼 中国台湾 (Taiwan) 01 - djkyc",
         "🇹🇼 中国台湾 (Taiwan) 02 - djkyc",
         "🇹🇼 中国台湾 (Taiwan) 03 - djkyc",
-        "🇹🇼 中国台湾 (Taiwan) 04 - djkyc"
+        "🇹🇼 中国台湾 (Taiwan) 04 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 05 - djkyc",
+        "🇹🇼 中国台湾 (Taiwan) 06 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
