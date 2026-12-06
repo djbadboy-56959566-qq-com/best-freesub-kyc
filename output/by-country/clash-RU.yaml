@@ -5,18 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - djkyc
-  server: 37.235.217.114
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02 - djkyc
   server: 37.235.217.232
   port: 443
   udp: true
@@ -28,7 +16,32 @@ proxies:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
   client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 02 - djkyc
+  server: 187.55.160.228
+  port: 443
+  udp: true
+  type: vless
+  uuid: c02437b5-e6cb-4359-8b0d-0ab6d2c49edf
+  tls: true
+  servername: dune-vale.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: yjeyys0xs3d98qcd
 - name: 🇷🇺 俄罗斯 (Russia) 03 - djkyc
+  server: 37.235.217.114
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 04 - djkyc
   server: edge.bookmai.com
   port: 443
   udp: true
@@ -39,15 +52,15 @@ proxies:
   reality-opts:
     public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
   servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 04 - djkyc
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 05 - djkyc
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
-- name: 🇷🇺 俄罗斯 (Russia) 05 - djkyc
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+- name: 🇷🇺 俄罗斯 (Russia) 06 - djkyc
   server: 176.114.83.147
   port: 443
   udp: true
@@ -57,23 +70,21 @@ proxies:
   servername: okaqyrrjjtgvihuows.fcloudservices.site
   skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 06 - djkyc
-  server: 176.57.215.54
-  port: 37508
+- name: 🇷🇺 俄罗斯 (Russia) 07 - djkyc
+  server: 188.225.35.207
+  port: 443
   udp: true
   type: vless
-  uuid: ef02c262-77a0-429f-8b8f-9eb6ad18f8c0
+  uuid: ab439f3f-f2be-40f5-8035-09c5ca9a84d1
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: _Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8
-    short-id: d3
-  servername: www.oracle.com
-  client-fingerprint: ''
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇷🇺 俄罗斯 (Russia) 07 - djkyc
-  server: 201.8.64.254
+    public-key: I0be_SbeuM5NBPLgafibWYEpxYUDux_Kbq0j3kggQUE
+    short-id: 1276479846f68521
+  servername: ag.coffeezavr.online
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 08 - djkyc
+  server: 195.206.235.232
   port: 443
   udp: true
   type: vless
@@ -83,8 +94,8 @@ proxies:
     public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
     short-id: 361d0dd59c70516f
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 08 - djkyc
+  client-fingerprint: random
+- name: 🇷🇺 俄罗斯 (Russia) 09 - djkyc
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -112,6 +123,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 07 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 08 - djkyc
+  - 🇷🇺 俄罗斯 (Russia) 09 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -125,5 +137,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 06 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 07 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 08 - djkyc
+  - 🇷🇺 俄罗斯 (Russia) 09 - djkyc
 rules:
 - MATCH,PROXIES

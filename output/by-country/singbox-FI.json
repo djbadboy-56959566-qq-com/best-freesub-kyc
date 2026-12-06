@@ -4,20 +4,34 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 01 - djkyc",
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "45.144.234.157"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 (Finland) 02 - djkyc",
       "server": "177.202.65.183",
       "server_port": 443,
       "password": "96c05d38-f509-4968-8970-4a11918983ec",
       "tls": {
         "enabled": true,
         "server_name": "fi.alderfield.apruxdomain.xyz",
-        "insecure": true
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 02 - djkyc",
+      "tag": "🇫🇮 芬兰 (Finland) 03 - djkyc",
       "server": "2.27.122.255",
       "server_port": 443,
       "uuid": "e307f400-d65e-4afd-bfe2-9a54deca5678",
@@ -27,7 +41,7 @@
         "server_name": "sun9-37.userapi.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -37,43 +51,44 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇫🇮 芬兰 (Finland) 03 - djkyc",
-      "server": "185.106.99.187",
-      "server_port": 8388,
-      "method": "chacha20-ietf-poly1305",
-      "password": "YWUzZ"
-    },
-    {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 04 - djkyc",
-      "server": "48.102.142.245",
-      "server_port": 443,
-      "password": "96c05d38-f509-4968-8970-4a11918983ec",
+      "server": "46.149.68.20",
+      "server_port": 2101,
+      "uuid": "4e2534df-7edd-40a7-9da9-9e8eb80cd4e9",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fi-reserv.alderfield.apruxdomain.xyz",
-        "insecure": false
+        "server_name": "ads.x5.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4JIaQ77h0-DJ-EmVJe_9bIxPBsxp7Drr4cJPC5ICN1U",
+          "short_id": "af6bd9c40ec3b19b"
+        }
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 05 - djkyc",
-      "server": "77.83.247.149",
-      "server_port": 443,
-      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "server": "45.15.186.177",
+      "server_port": 23545,
+      "uuid": "fafb42e6-7d81-40aa-bf4d-e849f4136a5b",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "fi-1.udpstream.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
-          "short_id": "1b430b2d"
+          "public_key": "IZ9HnoNBZDB0e15eA-_Ve7N6nuilZ_vR-4RzMcSgBV0",
+          "short_id": "4c9499e6fc251e0c"
         }
       }
     },
@@ -99,6 +114,39 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 (Finland) 07 - djkyc",
+      "server": "77.83.247.149",
+      "server_port": 443,
+      "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA",
+          "short_id": "1b430b2d"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 芬兰 (Finland) 08 - djkyc",
+      "server": "48.102.142.245",
+      "server_port": 443,
+      "password": "96c05d38-f509-4968-8970-4a11918983ec",
+      "tls": {
+        "enabled": true,
+        "server_name": "fi-reserv.alderfield.apruxdomain.xyz",
+        "insecure": false
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -108,7 +156,9 @@
         "🇫🇮 芬兰 (Finland) 03 - djkyc",
         "🇫🇮 芬兰 (Finland) 04 - djkyc",
         "🇫🇮 芬兰 (Finland) 05 - djkyc",
-        "🇫🇮 芬兰 (Finland) 06 - djkyc"
+        "🇫🇮 芬兰 (Finland) 06 - djkyc",
+        "🇫🇮 芬兰 (Finland) 07 - djkyc",
+        "🇫🇮 芬兰 (Finland) 08 - djkyc"
       ]
     },
     {
@@ -120,7 +170,9 @@
         "🇫🇮 芬兰 (Finland) 03 - djkyc",
         "🇫🇮 芬兰 (Finland) 04 - djkyc",
         "🇫🇮 芬兰 (Finland) 05 - djkyc",
-        "🇫🇮 芬兰 (Finland) 06 - djkyc"
+        "🇫🇮 芬兰 (Finland) 06 - djkyc",
+        "🇫🇮 芬兰 (Finland) 07 - djkyc",
+        "🇫🇮 芬兰 (Finland) 08 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
