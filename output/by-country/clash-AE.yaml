@@ -19,22 +19,37 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇪 阿联酋 (UAE) 03 - djkyc
-  server: 84.235.244.108
-  port: 22573
+  server: 217.60.147.54
+  port: 443
   udp: true
   type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
+  uuid: c92f130b-7679-49eb-9473-8b6fea5dd0cf
+  tls: true
+  servername: 217.60.147.54
+  skip-cert-verify: false
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
 - name: 🇦🇪 阿联酋 (UAE) 04 - djkyc
+  server: 144.31.130.140
+  port: 443
+  udp: true
+  type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: nvdzu8ldQpQG4mvSQO9qOaePyHmaezdqB7VI80y4sFo
+    short-id: eda3fdbedf69a6a3
+  servername: ae1.nfnpx.online
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 (UAE) 05 - djkyc
   server: vde.b.qaz.it.com
   port: 9543
   udp: true
   type: vless
-  uuid: a9b542bb-38ef-4cb4-9bba-0741f84222af
+  uuid: 8c0690fc-6fc2-45fd-b41d-60ec999eb70f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -42,17 +57,47 @@ proxies:
     short-id: 123abcdf
   servername: storage.yandexcloud.net
   client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 (UAE) 05 - djkyc
-  server: 95.174.68.188
-  port: 14430
+- name: 🇦🇪 阿联酋 (UAE) 06 - djkyc
+  server: uae.unixzone.us
+  port: 22573
   udp: true
   type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   network: ws
   ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
+    path: /
+- name: 🇦🇪 阿联酋 (UAE) 07 - djkyc
+  server: blob.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: blob.plumstatic.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇦🇪 阿联酋 (UAE) 08 - djkyc
+  server: static.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: static.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇦🇪 阿联酋 (UAE) 09 - djkyc
+  server: 89.125.151.127
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
 proxy-groups:
 - name: PROXIES
   type: select
@@ -63,6 +108,10 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 03 - djkyc
   - 🇦🇪 阿联酋 (UAE) 04 - djkyc
   - 🇦🇪 阿联酋 (UAE) 05 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 06 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 07 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 08 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 09 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -73,5 +122,9 @@ proxy-groups:
   - 🇦🇪 阿联酋 (UAE) 03 - djkyc
   - 🇦🇪 阿联酋 (UAE) 04 - djkyc
   - 🇦🇪 阿联酋 (UAE) 05 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 06 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 07 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 08 - djkyc
+  - 🇦🇪 阿联酋 (UAE) 09 - djkyc
 rules:
 - MATCH,PROXIES

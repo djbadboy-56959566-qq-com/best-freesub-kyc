@@ -7,29 +7,37 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 01 - djkyc",
       "server": "195.238.126.20",
-      "server_port": 9068,
-      "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - djkyc",
-      "server": "195.238.126.20",
       "server_port": 9011,
       "method": "aes-256-cfb",
       "password": "M3t2ZEQcMGRWBjRa"
     },
     {
       "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - djkyc",
+      "server": "195.238.126.20",
+      "server_port": 9008,
+      "method": "aes-256-cfb",
+      "password": "y9VURyNzJWNRYEGQ"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 03 - djkyc",
       "server": "195.238.126.20",
-      "server_port": 9078,
+      "server_port": 9002,
       "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
+      "password": "b8KkNDjEd5QqFyRm"
     },
     {
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 04 - djkyc",
+      "server": "195.238.126.20",
+      "server_port": 9068,
+      "method": "aes-256-cfb",
+      "password": "mwgRg9hRq3b4Qnwb"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - djkyc",
       "server": "195.238.126.20",
       "server_port": 9012,
       "method": "aes-256-cfb",
@@ -37,23 +45,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 05 - djkyc",
-      "server": "195.238.126.20",
-      "server_port": 9086,
-      "method": "aes-256-cfb",
-      "password": "37Z4TFCYhfxcpc9Q"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 06 - djkyc",
-      "server": "195.238.126.20",
-      "server_port": 9045,
-      "method": "aes-256-cfb",
-      "password": "Lp27rqyJq72bZsqX"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - djkyc",
       "server": "195.238.126.20",
       "server_port": 9001,
       "method": "aes-256-cfb",
@@ -61,16 +53,32 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 07 - djkyc",
+      "server": "195.238.126.20",
+      "server_port": 9045,
+      "method": "aes-256-cfb",
+      "password": "Lp27rqyJq72bZsqX"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 08 - djkyc",
       "server": "195.238.126.20",
-      "server_port": 9008,
+      "server_port": 9086,
       "method": "aes-256-cfb",
-      "password": "y9VURyNzJWNRYEGQ"
+      "password": "37Z4TFCYhfxcpc9Q"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 09 - djkyc",
+      "server": "195.238.126.20",
+      "server_port": 9078,
+      "method": "aes-256-cfb",
+      "password": "JCJpbRbQZNw9XFZG"
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 09 - djkyc",
-      "server": "lt.glassgrove.cloud",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 10 - djkyc",
+      "server": "5.199.171.198",
       "server_port": 443,
       "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
       "flow": "xtls-rprx-vision",
@@ -79,7 +87,7 @@
         "server_name": "lt.glassgrove.cloud",
         "utls": {
           "enabled": true,
-          "fingerprint": ""
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -101,7 +109,8 @@
         "🇱🇹 立陶宛 (Lithuania) 06 - djkyc",
         "🇱🇹 立陶宛 (Lithuania) 07 - djkyc",
         "🇱🇹 立陶宛 (Lithuania) 08 - djkyc",
-        "🇱🇹 立陶宛 (Lithuania) 09 - djkyc"
+        "🇱🇹 立陶宛 (Lithuania) 09 - djkyc",
+        "🇱🇹 立陶宛 (Lithuania) 10 - djkyc"
       ]
     },
     {
@@ -116,7 +125,8 @@
         "🇱🇹 立陶宛 (Lithuania) 06 - djkyc",
         "🇱🇹 立陶宛 (Lithuania) 07 - djkyc",
         "🇱🇹 立陶宛 (Lithuania) 08 - djkyc",
-        "🇱🇹 立陶宛 (Lithuania) 09 - djkyc"
+        "🇱🇹 立陶宛 (Lithuania) 09 - djkyc",
+        "🇱🇹 立陶宛 (Lithuania) 10 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

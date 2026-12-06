@@ -15,7 +15,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "ios"
         },
         "reality": {
           "enabled": true,
@@ -32,17 +32,9 @@
       "password": "gf1:gfhysteria2024",
       "tls": {
         "enabled": true,
-        "server_name": "speedtest.tinkoff.ru",
+        "server_name": "css.rbxcdn.com",
         "insecure": true
       }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇷🇴 罗马尼亚 (Romania) 03 - djkyc",
-      "server": "82.152.132.211",
-      "server_port": 8044,
-      "method": "chacha20-ietf-poly1305",
-      "password": "iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f"
     },
     {
       "type": "selector",
@@ -50,8 +42,7 @@
       "outbounds": [
         "auto",
         "🇷🇴 罗马尼亚 (Romania) 01 - djkyc",
-        "🇷🇴 罗马尼亚 (Romania) 02 - djkyc",
-        "🇷🇴 罗马尼亚 (Romania) 03 - djkyc"
+        "🇷🇴 罗马尼亚 (Romania) 02 - djkyc"
       ]
     },
     {
@@ -59,8 +50,7 @@
       "tag": "auto",
       "outbounds": [
         "🇷🇴 罗马尼亚 (Romania) 01 - djkyc",
-        "🇷🇴 罗马尼亚 (Romania) 02 - djkyc",
-        "🇷🇴 罗马尼亚 (Romania) 03 - djkyc"
+        "🇷🇴 罗马尼亚 (Romania) 02 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
