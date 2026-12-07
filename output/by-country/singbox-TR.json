@@ -19,12 +19,33 @@
       "password": "JU2q16VbzePsdasZEbPXWT"
     },
     {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - djkyc",
+      "server": "a8083et.de28.hopnode.icu",
+      "server_port": 443,
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+      "tls": {
+        "enabled": true,
+        "server_name": "a8083et.de28.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM",
+          "short_id": "39496c3904d5ab31"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇹🇷 土耳其 (Turkey) 01 - djkyc",
-        "🇹🇷 土耳其 (Turkey) 02 - djkyc"
+        "🇹🇷 土耳其 (Turkey) 02 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 03 - djkyc"
       ]
     },
     {
@@ -32,7 +53,8 @@
       "tag": "auto",
       "outbounds": [
         "🇹🇷 土耳其 (Turkey) 01 - djkyc",
-        "🇹🇷 土耳其 (Turkey) 02 - djkyc"
+        "🇹🇷 土耳其 (Turkey) 02 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 03 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

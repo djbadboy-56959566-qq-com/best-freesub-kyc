@@ -6,6 +6,111 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - djkyc",
+      "server": "109.238.94.140",
+      "server_port": 8443,
+      "uuid": "4fa0ca1b-0742-419d-8fd2-3f698e06b206",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "w-mebel.pro",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "YhT24GkuI1r7Fwo8pxIYH3CmTtbRlYs5X7fWtYp3vTY",
+          "short_id": "05f4f85fdc6c1379"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 02 - djkyc",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "fdbffe99-2c3f-4e6e-8f95-b630986fba22",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 03 - djkyc",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "a47bfd8d-1bcd-4724-ac9e-caf6b04eb8e1",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 04 - djkyc",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 05 - djkyc",
+      "server": "vde.b.qaz.it.com",
+      "server_port": 9543,
+      "uuid": "a9b542bb-38ef-4cb4-9bba-0741f84222af",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "storage.yandexcloud.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc",
+          "short_id": "123abcdf"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 (Czech) 06 - djkyc",
       "server": "187.52.45.179",
       "server_port": 34812,
       "uuid": "a449d403-11e5-4378-a215-b9b3c1c4e21d",
@@ -32,14 +137,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - djkyc"
+        "🇨🇿 捷克 (Czech) 01 - djkyc",
+        "🇨🇿 捷克 (Czech) 02 - djkyc",
+        "🇨🇿 捷克 (Czech) 03 - djkyc",
+        "🇨🇿 捷克 (Czech) 04 - djkyc",
+        "🇨🇿 捷克 (Czech) 05 - djkyc",
+        "🇨🇿 捷克 (Czech) 06 - djkyc"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - djkyc"
+        "🇨🇿 捷克 (Czech) 01 - djkyc",
+        "🇨🇿 捷克 (Czech) 02 - djkyc",
+        "🇨🇿 捷克 (Czech) 03 - djkyc",
+        "🇨🇿 捷克 (Czech) 04 - djkyc",
+        "🇨🇿 捷克 (Czech) 05 - djkyc",
+        "🇨🇿 捷克 (Czech) 06 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
