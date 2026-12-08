@@ -5,18 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - djkyc
-  server: 45.14.201.96
-  port: 443
+  server: 65.109.163.3
+  port: 4680
   udp: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE
-    short-id: 470f6bb244a06faa
-  servername: c3b9d8t.fi7.nodegate.club
-  client-fingerprint: firefox
+  type: ss
+  cipher: 2022-blake3-aes-128-gcm
+  password: 1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ==
 - name: 🇫🇮 芬兰 (Finland) 02 - djkyc
   server: 85.192.48.101
   port: 443
@@ -54,7 +48,7 @@ proxies:
     headers:
       Host: 45.144.234.157
 - name: 🇫🇮 芬兰 (Finland) 05 - djkyc
-  server: 153.56.228.250
+  server: storage-finland.peregrine-sub.net
   port: 25353
   udp: true
   type: vless
@@ -65,21 +59,8 @@ proxies:
     public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
     short-id: 664b92f5168dd1b4
   servername: storage-finland.peregrine-sub.net
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇫🇮 芬兰 (Finland) 06 - djkyc
-  server: fi3.nucu4ka.space
-  port: 4443
-  udp: true
-  type: vless
-  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
-    short-id: b6e0c5d0f2d5f45d
-  servername: bobaibiba.site
-  client-fingerprint: random
-- name: 🇫🇮 芬兰 (Finland) 07 - djkyc
   server: 77.83.247.149
   port: 443
   udp: true
@@ -92,29 +73,6 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 08 - djkyc
-  server: 5.222.50.86
-  port: 443
-  udp: true
-  type: trojan
-  password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
-  sni: 5.222.50.86
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /connect/c793b4d749868ce5ebc23da06570f20e
-- name: 🇫🇮 芬兰 (Finland) 09 - djkyc
-  server: docs.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: docs.plumstatic.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /ws
 proxy-groups:
 - name: PROXIES
   type: select
@@ -126,9 +84,6 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 04 - djkyc
   - 🇫🇮 芬兰 (Finland) 05 - djkyc
   - 🇫🇮 芬兰 (Finland) 06 - djkyc
-  - 🇫🇮 芬兰 (Finland) 07 - djkyc
-  - 🇫🇮 芬兰 (Finland) 08 - djkyc
-  - 🇫🇮 芬兰 (Finland) 09 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -140,8 +95,5 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 04 - djkyc
   - 🇫🇮 芬兰 (Finland) 05 - djkyc
   - 🇫🇮 芬兰 (Finland) 06 - djkyc
-  - 🇫🇮 芬兰 (Finland) 07 - djkyc
-  - 🇫🇮 芬兰 (Finland) 08 - djkyc
-  - 🇫🇮 芬兰 (Finland) 09 - djkyc
 rules:
 - MATCH,PROXIES

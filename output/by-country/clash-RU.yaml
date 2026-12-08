@@ -5,38 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - djkyc
-  server: 187.55.160.228
-  port: 443
-  udp: true
-  type: vless
-  uuid: 8dfe0fdd-dceb-40f4-84ad-8bd700f35a52
-  tls: true
-  servername: dune-vale.cdn.cachefleet.com
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: grpc
-  grpc-opts:
-    grpc-service-name: yjeyys0xs3d98qcd
-- name: 🇷🇺 俄罗斯 (Russia) 02 - djkyc
   server: 130.49.189.158
   port: 43558
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - djkyc
-  server: 79.182.70.232
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇷🇺 俄罗斯 (Russia) 02 - djkyc
+  server: 222.167.237.236
   port: 443
   udp: true
   type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  uuid: c8e7e1f9-64b3-41bf-a3f8-43bf297137b5
   tls: true
-  reality-opts:
-    public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-    short-id: 361d0dd59c70516f
-  servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 04 - djkyc
+  servername: tansy-crest.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+- name: 🇷🇺 俄罗斯 (Russia) 03 - djkyc
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -45,86 +33,36 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: random
+  client-fingerprint: edge
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 05 - djkyc
-  server: 185.178.208.167
+- name: 🇷🇺 俄罗斯 (Russia) 04 - djkyc
+  server: news.cityguide.site
   port: 443
   udp: true
   type: vless
-  uuid: d39eefdc-8e5a-0001-8bde-b333b1f03519
+  uuid: 36c7a91d-d589-4c26-ac59-a4999d700eb2
+  flow: xtls-rprx-vision
   tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 06 - djkyc
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: 7a321b5c-521a-0001-a902-32716218a804
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 07 - djkyc
-  server: 185.178.208.167
-  port: 443
-  udp: true
-  type: vless
-  uuid: b525921f-1902-0001-9b18-34aa847f5b57
-  tls: true
-  servername: api.14887277.xyz
-  skip-cert-verify: false
-  client-fingerprint: qq
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
-- name: 🇷🇺 俄罗斯 (Russia) 08 - djkyc
-  server: 45.10.43.219
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: xzhridtnihtmtgdoic.my-fade.cloud
+  servername: news.cityguide.site
   skip-cert-verify: false
   client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: xzhridtnihtmtgdoic.my-fade.cloud
-- name: 🇷🇺 俄罗斯 (Russia) 09 - djkyc
-  server: api.14887277.xyz
+- name: 🇷🇺 俄罗斯 (Russia) 05 - djkyc
+  server: 9a7c6ct.msk5.hopnode.icu
   port: 443
   udp: true
   type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  flow: xtls-rprx-vision
   tls: true
-  servername: bioton-trade.ru
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /session
-    headers:
-      Host: api.14887277.xyz
+  reality-opts:
+    public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+    short-id: 2c88f347d4db6b6c
+  servername: 9a7c6ct.msk5.hopnode.icu
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -135,10 +73,6 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 04 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 05 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 06 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 07 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 08 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 09 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -149,9 +83,5 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 03 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 04 - djkyc
   - 🇷🇺 俄罗斯 (Russia) 05 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 06 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 07 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 08 - djkyc
-  - 🇷🇺 俄罗斯 (Russia) 09 - djkyc
 rules:
 - MATCH,PROXIES

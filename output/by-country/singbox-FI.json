@@ -4,25 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇫🇮 芬兰 (Finland) 01 - djkyc",
-      "server": "45.14.201.96",
-      "server_port": 443,
-      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "c3b9d8t.fi7.nodegate.club",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE",
-          "short_id": "470f6bb244a06faa"
-        }
-      }
+      "server": "65.109.163.3",
+      "server_port": 4680,
+      "method": "2022-blake3-aes-128-gcm",
+      "password": "1JvlmtT4v8y1yGczDtT6Ww==:SMQE/Dhsx4w9ILIH7Z/OpQ=="
     },
     {
       "type": "vless",
@@ -82,7 +69,7 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 05 - djkyc",
-      "server": "153.56.228.250",
+      "server": "storage-finland.peregrine-sub.net",
       "server_port": 25353,
       "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
       "flow": "xtls-rprx-vision",
@@ -91,7 +78,7 @@
         "server_name": "storage-finland.peregrine-sub.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -103,27 +90,6 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 06 - djkyc",
-      "server": "fi3.nucu4ka.space",
-      "server_port": 4443,
-      "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "bobaibiba.site",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
-          "short_id": "b6e0c5d0f2d5f45d"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 07 - djkyc",
       "server": "77.83.247.149",
       "server_port": 443,
       "uuid": "22ddd10f-c3c9-5f31-a315-1b8928b4a38c",
@@ -143,41 +109,6 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇫🇮 芬兰 (Finland) 08 - djkyc",
-      "server": "5.222.50.86",
-      "server_port": 443,
-      "password": "ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs",
-      "tls": {
-        "enabled": true,
-        "server_name": "5.222.50.86",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/connect/c793b4d749868ce5ebc23da06570f20e"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 (Finland) 09 - djkyc",
-      "server": "docs.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "docs.plumstatic.com",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -187,10 +118,7 @@
         "🇫🇮 芬兰 (Finland) 03 - djkyc",
         "🇫🇮 芬兰 (Finland) 04 - djkyc",
         "🇫🇮 芬兰 (Finland) 05 - djkyc",
-        "🇫🇮 芬兰 (Finland) 06 - djkyc",
-        "🇫🇮 芬兰 (Finland) 07 - djkyc",
-        "🇫🇮 芬兰 (Finland) 08 - djkyc",
-        "🇫🇮 芬兰 (Finland) 09 - djkyc"
+        "🇫🇮 芬兰 (Finland) 06 - djkyc"
       ]
     },
     {
@@ -202,10 +130,7 @@
         "🇫🇮 芬兰 (Finland) 03 - djkyc",
         "🇫🇮 芬兰 (Finland) 04 - djkyc",
         "🇫🇮 芬兰 (Finland) 05 - djkyc",
-        "🇫🇮 芬兰 (Finland) 06 - djkyc",
-        "🇫🇮 芬兰 (Finland) 07 - djkyc",
-        "🇫🇮 芬兰 (Finland) 08 - djkyc",
-        "🇫🇮 芬兰 (Finland) 09 - djkyc"
+        "🇫🇮 芬兰 (Finland) 06 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

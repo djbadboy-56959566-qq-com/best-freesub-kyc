@@ -6,10 +6,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 01 - djkyc",
-      "server": "89.125.151.127",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "2RXtncRmxOCPnNJvr9E2Ko"
+      "server": "151.241.19.29",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -22,14 +22,38 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇪 阿联酋 (UAE) 03 - djkyc",
-      "server": "151.241.19.29",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "89.125.151.127",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "2RXtncRmxOCPnNJvr9E2Ko"
     },
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 04 - djkyc",
+      "server": "31.59.169.173",
+      "server_port": 443,
+      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81",
+      "tls": {
+        "enabled": true,
+        "server_name": "31-59-169-173.sslip.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "QVq6xjHAVdgdRojPFArpW13c1wnAm_GevlFzZPXCuz8",
+          "short_id": "f3893dce87b95694"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 05 - djkyc",
       "server": "212.192.3.237",
       "server_port": 9543,
       "uuid": "54b7761a-113d-4f4c-8552-95cf3e314f15",
@@ -50,7 +74,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 05 - djkyc",
+      "tag": "🇦🇪 阿联酋 (UAE) 06 - djkyc",
       "server": "144.31.130.140",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -71,7 +95,21 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 06 - djkyc",
+      "tag": "🇦🇪 阿联酋 (UAE) 07 - djkyc",
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "95.174.68.188"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 08 - djkyc",
       "server": "212.192.3.63",
       "server_port": 9543,
       "uuid": "ff893538-4260-4236-8a20-055e9d45c0ce",
@@ -91,30 +129,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇦🇪 阿联酋 (UAE) 07 - djkyc",
-      "server": "151.241.19.44",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 08 - djkyc",
-      "server": "95.174.68.188",
-      "server_port": 14430,
-      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0",
-      "transport": {
-        "type": "ws",
-        "path": "/vless"
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 09 - djkyc",
       "server": "138.124.121.153",
@@ -125,6 +139,9 @@
         "enabled": true,
         "server_name": "img.photostockhub.online",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -134,47 +151,15 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 10 - djkyc",
-      "server": "uae.unixzone.us",
+      "server": "84.235.244.108",
       "server_port": 22573,
       "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
       "transport": {
-        "type": "ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 11 - djkyc",
-      "server": "blob.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "blob.plumstatic.com",
-        "insecure": false
-      },
-      "transport": {
         "type": "ws",
-        "path": "/ws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 12 - djkyc",
-      "server": "static.plumstatic.com",
-      "server_port": 443,
-      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
-      "tls": {
-        "enabled": true,
-        "server_name": "static.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
+        "path": "/",
+        "headers": {
+          "Host": "uae.unixzone.us"
         }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ws"
       }
     },
     {
@@ -191,9 +176,7 @@
         "🇦🇪 阿联酋 (UAE) 07 - djkyc",
         "🇦🇪 阿联酋 (UAE) 08 - djkyc",
         "🇦🇪 阿联酋 (UAE) 09 - djkyc",
-        "🇦🇪 阿联酋 (UAE) 10 - djkyc",
-        "🇦🇪 阿联酋 (UAE) 11 - djkyc",
-        "🇦🇪 阿联酋 (UAE) 12 - djkyc"
+        "🇦🇪 阿联酋 (UAE) 10 - djkyc"
       ]
     },
     {
@@ -209,9 +192,7 @@
         "🇦🇪 阿联酋 (UAE) 07 - djkyc",
         "🇦🇪 阿联酋 (UAE) 08 - djkyc",
         "🇦🇪 阿联酋 (UAE) 09 - djkyc",
-        "🇦🇪 阿联酋 (UAE) 10 - djkyc",
-        "🇦🇪 阿联酋 (UAE) 11 - djkyc",
-        "🇦🇪 阿联酋 (UAE) 12 - djkyc"
+        "🇦🇪 阿联酋 (UAE) 10 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
