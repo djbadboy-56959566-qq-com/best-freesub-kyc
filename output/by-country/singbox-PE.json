@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇮🇪 爱尔兰 (Ireland) 01 - djkyc",
-      "server": "162.159.160.131",
-      "server_port": 2087,
-      "uuid": "50414e45-4c5f-5a45-5553-e5e81d100220",
+      "tag": "🇵🇪 秘鲁 (Peru) 01 - djkyc",
+      "server": "134.185.81.5",
+      "server_port": 47881,
+      "uuid": "59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "g6zw28emu0as.pages.dev",
-        "insecure": false,
+        "server_name": "www.tesla.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/stream/PANEL_ZEUS/e5e81d100220",
-        "headers": {
-          "Host": "g6zw28emu0as.pages.dev"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6XmXX1QXGodmtqU37Zx9CDHnCnPtonRdq8ieLmt__g4",
+          "short_id": "38d72071"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 爱尔兰 (Ireland) 01 - djkyc"
+        "🇵🇪 秘鲁 (Peru) 01 - djkyc"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 爱尔兰 (Ireland) 01 - djkyc"
+        "🇵🇪 秘鲁 (Peru) 01 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

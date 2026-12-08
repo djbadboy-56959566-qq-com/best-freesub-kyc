@@ -5,6 +5,19 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 (Finland) 01 - djkyc
+  server: 45.14.201.96
+  port: 443
+  udp: true
+  type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: mn-bcb_mvTwVbf7snPclXh89wue3YqXu0aqmSs1yjRE
+    short-id: 470f6bb244a06faa
+  servername: c3b9d8t.fi7.nodegate.club
+  client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 02 - djkyc
   server: 85.192.48.101
   port: 443
   udp: true
@@ -17,15 +30,6 @@ proxies:
     short-id: c47eebaddf019503
   servername: fin1.nfnpx.online
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 02 - djkyc
-  server: 45.144.234.157
-  port: 14430
-  udp: true
-  type: vless
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  network: ws
-  ws-opts:
-    path: /vless
 - name: 🇫🇮 芬兰 (Finland) 03 - djkyc
   server: 95.216.27.15
   port: 2054
@@ -39,6 +43,43 @@ proxies:
   servername: www.google.com
   client-fingerprint: chrome
 - name: 🇫🇮 芬兰 (Finland) 04 - djkyc
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
+- name: 🇫🇮 芬兰 (Finland) 05 - djkyc
+  server: 153.56.228.250
+  port: 25353
+  udp: true
+  type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
+    short-id: 664b92f5168dd1b4
+  servername: storage-finland.peregrine-sub.net
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 06 - djkyc
+  server: fi3.nucu4ka.space
+  port: 4443
+  udp: true
+  type: vless
+  uuid: a7c34591-cc3c-49fb-a270-6f4ef8e12de3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg
+    short-id: b6e0c5d0f2d5f45d
+  servername: bobaibiba.site
+  client-fingerprint: random
+- name: 🇫🇮 芬兰 (Finland) 07 - djkyc
   server: 77.83.247.149
   port: 443
   udp: true
@@ -51,44 +92,18 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - djkyc
-  server: 104.18.2.2
-  port: 80
-  udp: true
-  type: vless
-  uuid: 9f1d1576-30a9-4234-a268-0c9156abdb95
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: fi-edge-2.vn-a572f4f8.workers.dev
-- name: 🇫🇮 芬兰 (Finland) 06 - djkyc
-  server: 2.27.122.255
+- name: 🇫🇮 芬兰 (Finland) 08 - djkyc
+  server: 5.222.50.86
   port: 443
   udp: true
-  type: vless
-  uuid: e307f400-d65e-4afd-bfe2-9a54deca5678
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Uig-31Ux76EreEvx8Ntb0BwS1TkUGbu0LcsQsiAH6wg
-    short-id: d52d3ecf49447c2a
-  servername: sun9-37.userapi.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 07 - djkyc
-  server: storage-finland.peregrine-sub.net
-  port: 25353
-  udp: true
-  type: vless
-  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
-    short-id: 664b92f5168dd1b4
-  servername: storage-finland.peregrine-sub.net
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 08 - djkyc
+  type: trojan
+  password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
+  sni: 5.222.50.86
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /connect/c793b4d749868ce5ebc23da06570f20e
+- name: 🇫🇮 芬兰 (Finland) 09 - djkyc
   server: docs.plumstatic.com
   port: 443
   udp: true
@@ -100,19 +115,6 @@ proxies:
   network: ws
   ws-opts:
     path: /ws
-- name: 🇫🇮 芬兰 (Finland) 09 - djkyc
-  server: 85.198.86.112
-  port: 8451
-  udp: true
-  type: vless
-  uuid: 31d2db60-05d1-4665-9b5c-e1cf85c8ea62
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: WjXdoSq4gzIUpdThbjfhoP9AkMidUSWCcDE77CdPrxM
-    short-id: 596f5b94
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select

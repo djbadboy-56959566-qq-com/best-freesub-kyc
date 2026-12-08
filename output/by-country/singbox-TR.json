@@ -7,34 +7,34 @@
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - djkyc",
       "server": "188.132.174.237",
+      "server_port": 55164,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - djkyc",
+      "server": "188.132.174.237",
       "server_port": 44309,
       "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - djkyc",
-      "server": "194.87.41.228",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "JU2q16VbzePsdasZEbPXWT"
-    },
-    {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 03 - djkyc",
-      "server": "a8083et.de28.hopnode.icu",
+      "server": "144.31.130.96",
       "server_port": 443,
-      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "a8083et.de28.hopnode.icu",
+        "server_name": "tr1.nfnpx.online",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM",
-          "short_id": "39496c3904d5ab31"
+          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+          "short_id": "76fcb5564b425e62"
         }
       }
     },

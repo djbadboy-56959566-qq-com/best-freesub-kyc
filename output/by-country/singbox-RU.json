@@ -4,16 +4,39 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 01 - djkyc",
+      "server": "187.55.160.228",
+      "server_port": 443,
+      "uuid": "8dfe0fdd-dceb-40f4-84ad-8bd700f35a52",
+      "tls": {
+        "enabled": true,
+        "server_name": "dune-vale.cdn.cachefleet.com",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "yjeyys0xs3d98qcd"
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
       "server": "130.49.189.158",
       "server_port": 43558,
       "method": "chacha20-ietf-poly1305",
-      "password": "JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I="
+      "password": "dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck="
     },
     {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
+      "tag": "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
       "server": "79.182.70.232",
       "server_port": 443,
       "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
@@ -22,7 +45,7 @@
         "server_name": "5d0319t.nl7.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -32,15 +55,143 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
+      "server": "xinnusvpn.duckdns.org",
+      "server_port": 8443,
+      "uuid": "c90395e6-2140-47ad-a54d-9b166729d3ef",
       "tls": {
         "enabled": true,
-        "server_name": "srv-17e124.21freedom.net",
-        "insecure": true
+        "server_name": "xinnusvpn.duckdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wsnl",
+        "headers": {
+          "Host": "xinnusvpn.duckdns.org"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "d39eefdc-8e5a-0001-8bde-b333b1f03519",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.14887277.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session",
+        "headers": {
+          "Host": "api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "7a321b5c-521a-0001-a902-32716218a804",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.14887277.xyz",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session",
+        "headers": {
+          "Host": "api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
+      "server": "185.178.208.167",
+      "server_port": 443,
+      "uuid": "b525921f-1902-0001-9b18-34aa847f5b57",
+      "tls": {
+        "enabled": true,
+        "server_name": "api.14887277.xyz",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session",
+        "headers": {
+          "Host": "api.14887277.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
+      "server": "45.10.43.219",
+      "server_port": 8443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "xzhridtnihtmtgdoic.my-fade.cloud",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session",
+        "headers": {
+          "Host": "xzhridtnihtmtgdoic.my-fade.cloud"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 09 - djkyc",
+      "server": "api.14887277.xyz",
+      "server_port": 443,
+      "uuid": "00000000-0000-0001-0000-000000000000",
+      "tls": {
+        "enabled": true,
+        "server_name": "bioton-trade.ru",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/session",
+        "headers": {
+          "Host": "api.14887277.xyz"
+        }
       }
     },
     {
@@ -50,7 +201,13 @@
         "auto",
         "🇷🇺 俄罗斯 (Russia) 01 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 03 - djkyc"
+        "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 09 - djkyc"
       ]
     },
     {
@@ -59,7 +216,13 @@
       "outbounds": [
         "🇷🇺 俄罗斯 (Russia) 01 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 03 - djkyc"
+        "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 08 - djkyc",
+        "🇷🇺 俄罗斯 (Russia) 09 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
