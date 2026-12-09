@@ -31,6 +31,19 @@ proxies:
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - djkyc
+  server: 179.255.176.26
+  port: 20129
+  udp: true
+  type: vless
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8
+    short-id: 0c68c075fb4afb06
+  servername: betmenvpn.store
+  client-fingerprint: chrome
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 - djkyc
   server: 196.242.3.52
   port: 443
   udp: true
@@ -43,19 +56,6 @@ proxies:
     short-id: 495b02e4ce9bacd3
   servername: da1c91t.es2.hopnode.icu
   client-fingerprint: chrome
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - djkyc
-  server: 196.196.148.234
-  port: 443
-  udp: true
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: 0fce982486ad9e62
-  servername: 8cc3e3t.us12.safetunn.shop
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
