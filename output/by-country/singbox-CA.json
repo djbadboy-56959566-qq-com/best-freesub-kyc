@@ -4,28 +4,37 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 01 - djkyc",
-      "server": "54.39.96.233",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "gpw3chbi1bquce0s"
+      "server": "158.51.123.34",
+      "server_port": 443,
+      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "avgobeat.org",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/linkvws"
+      }
     },
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 02 - djkyc",
-      "server": "192.99.151.230",
-      "server_port": 8388,
+      "server": "51.222.136.236",
+      "server_port": 8882,
       "method": "aes-256-gcm",
-      "password": "itzvpn@321"
+      "password": "kDWvXYZoTBcGkC4"
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 03 - djkyc",
-      "server": "23.162.200.198",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto"
+      "server": "51.222.141.125",
+      "server_port": 445,
+      "method": "aes-256-gcm",
+      "password": "zDNVedRFPQexG9v"
     },
     {
       "type": "shadowsocks",
@@ -38,30 +47,38 @@
     {
       "type": "shadowsocks",
       "tag": "🇨🇦 加拿大 (Canada) 05 - djkyc",
-      "server": "51.222.136.236",
-      "server_port": 8882,
+      "server": "192.99.151.230",
+      "server_port": 8388,
       "method": "aes-256-gcm",
-      "password": "kDWvXYZoTBcGkC4"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇨🇦 加拿大 (Canada) 06 - djkyc",
-      "server": "134.195.196.211",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto"
+      "password": "itzvpn@321"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 07 - djkyc",
+      "tag": "🇨🇦 加拿大 (Canada) 06 - djkyc",
       "server": "137.184.174.93",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 07 - djkyc",
+      "server": "138.197.141.58",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "vmess",
       "tag": "🇨🇦 加拿大 (Canada) 08 - djkyc",
+      "server": "23.162.200.198",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto"
+    },
+    {
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 09 - djkyc",
       "server": "66.70.179.198",
       "server_port": 2053,
       "uuid": "54e63e71-e69e-4955-ad51-20b8dcb23587",
@@ -80,41 +97,65 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 09 - djkyc",
-      "server": "138.197.141.58",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 10 - djkyc",
+      "server": "209.200.246.148",
+      "server_port": 443,
+      "uuid": "ca52e2b6-fb9f-4dac-b6dc-49da9923f251",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk",
+          "short_id": "f98843107912e782"
+        }
+      }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 10 - djkyc",
+      "tag": "🇨🇦 加拿大 (Canada) 11 - djkyc",
+      "server": "51.222.12.127",
+      "server_port": 445,
+      "method": "aes-256-gcm",
+      "password": "zDNVedRFPQexG9v"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 12 - djkyc",
       "server": "51.79.64.198",
       "server_port": 8119,
       "method": "aes-256-gcm",
       "password": "cdBIDV42DCwnfIN"
     },
     {
-      "type": "vmess",
-      "tag": "🇨🇦 加拿大 (Canada) 11 - djkyc",
-      "server": "192.9.250.241",
-      "server_port": 443,
-      "uuid": "ee716238-0808-4db5-a6be-145dab475114",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇨🇦 加拿大 (Canada) 13 - djkyc",
+      "server": "103.106.229.177",
+      "server_port": 21004,
+      "uuid": "67952583-8572-42e1-943d-0602794f885b",
       "tls": {
         "enabled": true,
-        "server_name": "avgobeat.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/linkvws"
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA",
+          "short_id": "4e0418d648f86141"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 12 - djkyc",
+      "tag": "🇨🇦 加拿大 (Canada) 14 - djkyc",
       "server": "103.106.229.177",
       "server_port": 21002,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
@@ -123,7 +164,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -134,7 +175,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 13 - djkyc",
+      "tag": "🇨🇦 加拿大 (Canada) 15 - djkyc",
       "server": "103.106.229.177",
       "server_port": 21001,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
@@ -143,7 +184,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -154,7 +195,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇦 加拿大 (Canada) 14 - djkyc",
+      "tag": "🇨🇦 加拿大 (Canada) 16 - djkyc",
       "server": "103.106.229.177",
       "server_port": 21003,
       "uuid": "67952583-8572-42e1-943d-0602794f885b",
@@ -174,11 +215,27 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇨🇦 加拿大 (Canada) 15 - djkyc",
-      "server": "51.79.49.116",
-      "server_port": 8882,
+      "tag": "🇨🇦 加拿大 (Canada) 17 - djkyc",
+      "server": "51.222.155.32",
+      "server_port": 5003,
       "method": "aes-256-gcm",
-      "password": "kDWvXYZoTBcGkC4"
+      "password": "g5MeD6Ft3CWlJId"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇨🇦 加拿大 (Canada) 18 - djkyc",
+      "server": "51.222.155.113",
+      "server_port": 5601,
+      "method": "aes-256-gcm",
+      "password": "Y6R9pAtvxxzmGC"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇦 加拿大 (Canada) 19 - djkyc",
+      "server": "134.195.196.211",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto"
     },
     {
       "type": "selector",
@@ -199,7 +256,11 @@
         "🇨🇦 加拿大 (Canada) 12 - djkyc",
         "🇨🇦 加拿大 (Canada) 13 - djkyc",
         "🇨🇦 加拿大 (Canada) 14 - djkyc",
-        "🇨🇦 加拿大 (Canada) 15 - djkyc"
+        "🇨🇦 加拿大 (Canada) 15 - djkyc",
+        "🇨🇦 加拿大 (Canada) 16 - djkyc",
+        "🇨🇦 加拿大 (Canada) 17 - djkyc",
+        "🇨🇦 加拿大 (Canada) 18 - djkyc",
+        "🇨🇦 加拿大 (Canada) 19 - djkyc"
       ]
     },
     {
@@ -220,7 +281,11 @@
         "🇨🇦 加拿大 (Canada) 12 - djkyc",
         "🇨🇦 加拿大 (Canada) 13 - djkyc",
         "🇨🇦 加拿大 (Canada) 14 - djkyc",
-        "🇨🇦 加拿大 (Canada) 15 - djkyc"
+        "🇨🇦 加拿大 (Canada) 15 - djkyc",
+        "🇨🇦 加拿大 (Canada) 16 - djkyc",
+        "🇨🇦 加拿大 (Canada) 17 - djkyc",
+        "🇨🇦 加拿大 (Canada) 18 - djkyc",
+        "🇨🇦 加拿大 (Canada) 19 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

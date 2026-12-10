@@ -13,6 +13,13 @@
     {
       "type": "vless",
       "tag": "🇹🇷 土耳其 (Turkey) 02 - djkyc",
+      "server": "188.132.174.237",
+      "server_port": 44309,
+      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - djkyc",
       "server": "144.31.130.96",
       "server_port": 443,
       "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
@@ -22,7 +29,7 @@
         "server_name": "tr1.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -33,35 +40,59 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - djkyc",
-      "server": "188.132.174.237",
-      "server_port": 44309,
-      "uuid": "9cb270cb-c2c2-4a1b-bd89-6da68541f51f"
-    },
-    {
-      "type": "hysteria2",
       "tag": "🇹🇷 土耳其 (Turkey) 04 - djkyc",
-      "server": "tr-bur-01.theunknows.com",
-      "server_port": 444,
-      "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
+      "server": "45.141.148.251",
+      "server_port": 2083,
+      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
       "tls": {
         "enabled": true,
-        "server_name": "tr-bur-01.theunknows.com",
-        "insecure": false
+        "server_name": "45.141.148.251",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "insta-52d8d9b3"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - djkyc",
+      "server": "b2f3fet.tr2.safetunn.shop",
+      "server_port": 443,
+      "uuid": "d3f69409-2298-4d9f-adf1-c90812f0bffa",
+      "tls": {
+        "enabled": true,
+        "server_name": "b2f3fet.tr2.safetunn.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Vd3pjsGzKIyVcVp6wsY2L_Un1se_paWfSk_v6DQTIHE",
+          "short_id": "246659a22149b0bf"
+        }
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 05 - djkyc",
-      "server": "tr.subscriptionservice.ir",
+      "tag": "🇹🇷 土耳其 (Turkey) 06 - djkyc",
+      "server": "107.161.174.215",
       "server_port": 2089,
       "method": "chacha20-ietf-poly1305",
-      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH"
+      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 06 - djkyc",
-      "server": "direct-turkey.gamecenter-apple.info",
+      "tag": "🇹🇷 土耳其 (Turkey) 07 - djkyc",
+      "server": "78.135.73.190",
       "server_port": 443,
       "uuid": "4f0a9990-90f4-44a4-ba9c-ea0ebc0a9e18",
       "tls": {
@@ -73,7 +104,7 @@
         ],
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -94,7 +125,8 @@
         "🇹🇷 土耳其 (Turkey) 03 - djkyc",
         "🇹🇷 土耳其 (Turkey) 04 - djkyc",
         "🇹🇷 土耳其 (Turkey) 05 - djkyc",
-        "🇹🇷 土耳其 (Turkey) 06 - djkyc"
+        "🇹🇷 土耳其 (Turkey) 06 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 07 - djkyc"
       ]
     },
     {
@@ -106,7 +138,8 @@
         "🇹🇷 土耳其 (Turkey) 03 - djkyc",
         "🇹🇷 土耳其 (Turkey) 04 - djkyc",
         "🇹🇷 土耳其 (Turkey) 05 - djkyc",
-        "🇹🇷 土耳其 (Turkey) 06 - djkyc"
+        "🇹🇷 土耳其 (Turkey) 06 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 07 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

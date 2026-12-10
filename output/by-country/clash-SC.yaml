@@ -26,11 +26,32 @@ proxies:
   tls: true
   servername: 45.145.56.78
   skip-cert-verify: false
-  client-fingerprint: edge
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: ''
 - name: 🇸🇨 塞舌尔 (Seychelles) 03 - djkyc
+  server: 196.196.149.4
+  port: 443
+  udp: true
+  type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
+- name: 🇸🇨 塞舌尔 (Seychelles) 04 - djkyc
+  server: 156.226.174.41
+  port: 3232
+  udp: true
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t29.emnode.top
+  skip-cert-verify: false
+- name: 🇸🇨 塞舌尔 (Seychelles) 05 - djkyc
   server: 179.255.176.26
   port: 20129
   udp: true
@@ -42,20 +63,15 @@ proxies:
     public-key: UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8
     short-id: 0c68c075fb4afb06
   servername: betmenvpn.store
-  client-fingerprint: chrome
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - djkyc
-  server: 196.242.3.52
-  port: 443
+  client-fingerprint: random
+- name: 🇸🇨 塞舌尔 (Seychelles) 06 - djkyc
+  server: 156.226.174.41
+  port: 8773
   udp: true
-  type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: chrome
+  type: trojan
+  password: afb659e0-ffab-471e-b682-696f8c5b3c47
+  sni: t21.emnode.top
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -65,6 +81,8 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - djkyc
   - 🇸🇨 塞舌尔 (Seychelles) 03 - djkyc
   - 🇸🇨 塞舌尔 (Seychelles) 04 - djkyc
+  - 🇸🇨 塞舌尔 (Seychelles) 05 - djkyc
+  - 🇸🇨 塞舌尔 (Seychelles) 06 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -74,5 +92,7 @@ proxy-groups:
   - 🇸🇨 塞舌尔 (Seychelles) 02 - djkyc
   - 🇸🇨 塞舌尔 (Seychelles) 03 - djkyc
   - 🇸🇨 塞舌尔 (Seychelles) 04 - djkyc
+  - 🇸🇨 塞舌尔 (Seychelles) 05 - djkyc
+  - 🇸🇨 塞舌尔 (Seychelles) 06 - djkyc
 rules:
 - MATCH,PROXIES

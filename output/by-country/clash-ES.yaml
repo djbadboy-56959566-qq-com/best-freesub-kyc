@@ -6,75 +6,130 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - djkyc
   server: 5.188.181.201
-  port: 9005
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
-- name: 🇪🇸 西班牙 (Spain) 02 - djkyc
-  server: 5.188.181.201
-  port: 9000
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: a3GFYt36Sm82Vys9
-- name: 🇪🇸 西班牙 (Spain) 03 - djkyc
-  server: 5.188.181.201
-  port: 9031
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: BwcAUZk8hUFAkDGN
-- name: 🇪🇸 西班牙 (Spain) 04 - djkyc
-  server: 5.188.181.201
   port: 9019
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: GA9KzeEgvfxNrgmM
-- name: 🇪🇸 西班牙 (Spain) 05 - djkyc
+- name: 🇪🇸 西班牙 (Spain) 02 - djkyc
+  server: 5.188.181.201
+  port: 9027
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+- name: 🇪🇸 西班牙 (Spain) 03 - djkyc
+  server: 5.188.181.201
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇪🇸 西班牙 (Spain) 04 - djkyc
   server: 5.188.181.201
   port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: UkXRsXvR6buDMG2Y
-- name: 🇪🇸 西班牙 (Spain) 06 - djkyc
-  server: 5.188.181.201
-  port: 9030
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
-- name: 🇪🇸 西班牙 (Spain) 07 - djkyc
+- name: 🇪🇸 西班牙 (Spain) 05 - djkyc
   server: 5.188.181.201
   port: 9020
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: BNmAXXxAHYpTRdzu
-- name: 🇪🇸 西班牙 (Spain) 08 - djkyc
+- name: 🇪🇸 西班牙 (Spain) 06 - djkyc
+  server: 5.188.181.201
+  port: 9040
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: p9z5BVADH2YFs3MN
+- name: 🇪🇸 西班牙 (Spain) 07 - djkyc
   server: 5.188.181.201
   port: 9025
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: XPtzA9sCug3SPR4c
-- name: 🇪🇸 西班牙 (Spain) 09 - djkyc
-  server: 108.181.121.178
-  port: 443
+- name: 🇪🇸 西班牙 (Spain) 08 - djkyc
+  server: 5.188.181.201
+  port: 9041
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇪🇸 西班牙 (Spain) 09 - djkyc
+  server: 5.188.181.201
+  port: 9005
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
 - name: 🇪🇸 西班牙 (Spain) 10 - djkyc
+  server: 5.188.181.201
+  port: 9000
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: a3GFYt36Sm82Vys9
+- name: 🇪🇸 西班牙 (Spain) 11 - djkyc
+  server: 5.188.181.201
+  port: 9031
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: BwcAUZk8hUFAkDGN
+- name: 🇪🇸 西班牙 (Spain) 12 - djkyc
+  server: 5.188.181.201
+  port: 9037
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: TN2YqghxeFDKZfLU
+- name: 🇪🇸 西班牙 (Spain) 13 - djkyc
+  server: 5.188.181.201
+  port: 9054
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
+- name: 🇪🇸 西班牙 (Spain) 14 - djkyc
+  server: 5.188.181.201
+  port: 9003
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: JdmRK9gMEqFgs8nP
+- name: 🇪🇸 西班牙 (Spain) 15 - djkyc
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 11 - djkyc
+- name: 🇪🇸 西班牙 (Spain) 16 - djkyc
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+- name: 🇪🇸 西班牙 (Spain) 17 - djkyc
+  server: 83.147.18.3
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9f61cdf4-810d-4052-bbc7-2da0c8e20104
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA
+    short-id: fd8cf7e1173f0edb
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 18 - djkyc
   server: 212.227.235.66
   port: 2053
   udp: true
@@ -85,23 +140,21 @@ proxies:
     public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
     short-id: 385366c80310403d
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇪🇸 西班牙 (Spain) 12 - djkyc
-  server: 45.151.182.38
-  port: 39812
+  client-fingerprint: safari
+- name: 🇪🇸 西班牙 (Spain) 19 - djkyc
+  server: 179.255.176.26
+  port: 20113
   udp: true
   type: vless
-  uuid: e12d6313-f094-484d-9bb7-7d232cc2eea3
+  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: xHRSLbpAoxGuWocwmQS1UDl2QygQhffqJX-oyATKiwo
-    short-id: 630fc204d6e622b3
-  servername: es2.jetstoreapp.ru
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 3782f2ee24a9
-- name: 🇪🇸 西班牙 (Spain) 13 - djkyc
+    public-key: zc8xxFUb7t-0Sqa4tORr_uTH4bFKsJjyqqgTLeoGtlY
+    short-id: fcfff30694e4a94b
+  servername: betmenvpn.store
+  client-fingerprint: random
+- name: 🇪🇸 西班牙 (Spain) 20 - djkyc
   server: 46.28.71.247
   port: 443
   udp: true
@@ -113,7 +166,7 @@ proxies:
     public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
     short-id: 0dfc23fe80778c00
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: safari
 proxy-groups:
 - name: PROXIES
   type: select
@@ -132,6 +185,13 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 11 - djkyc
   - 🇪🇸 西班牙 (Spain) 12 - djkyc
   - 🇪🇸 西班牙 (Spain) 13 - djkyc
+  - 🇪🇸 西班牙 (Spain) 14 - djkyc
+  - 🇪🇸 西班牙 (Spain) 15 - djkyc
+  - 🇪🇸 西班牙 (Spain) 16 - djkyc
+  - 🇪🇸 西班牙 (Spain) 17 - djkyc
+  - 🇪🇸 西班牙 (Spain) 18 - djkyc
+  - 🇪🇸 西班牙 (Spain) 19 - djkyc
+  - 🇪🇸 西班牙 (Spain) 20 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -150,5 +210,12 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 11 - djkyc
   - 🇪🇸 西班牙 (Spain) 12 - djkyc
   - 🇪🇸 西班牙 (Spain) 13 - djkyc
+  - 🇪🇸 西班牙 (Spain) 14 - djkyc
+  - 🇪🇸 西班牙 (Spain) 15 - djkyc
+  - 🇪🇸 西班牙 (Spain) 16 - djkyc
+  - 🇪🇸 西班牙 (Spain) 17 - djkyc
+  - 🇪🇸 西班牙 (Spain) 18 - djkyc
+  - 🇪🇸 西班牙 (Spain) 19 - djkyc
+  - 🇪🇸 西班牙 (Spain) 20 - djkyc
 rules:
 - MATCH,PROXIES
