@@ -5,18 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - djkyc
-  server: 79.182.169.64
+  server: 194.87.138.206
   port: 443
   udp: true
   type: vless
-  uuid: 95973ddb-ba0f-4f3f-80df-77e7d7ead010
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: L3IX1Bhg9YnR6bm9UOiDpZTNXnv4oMsUkXy7gipau2w
-    short-id: 79ce1f37f5bed128
-  servername: drop12.rumost.top
-  client-fingerprint: firefox
+    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
+    short-id: c47eebaddf019503
+  servername: kz4.nfnpx.online
+  client-fingerprint: random
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - djkyc
   server: 3h-kazakhstan1.09vpn.com
   port: 80
@@ -28,6 +28,8 @@ proxies:
   network: ws
   ws-opts:
     path: /vmess/
+    headers:
+      Host: wrmelmwxlf.gktevlrqznwqqozy.fabpfs66gizmnojhcvqxwl.kytrcfzqla87gvgvs6c7kjnrubuh.cc
 - name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - djkyc
   server: 185.224.210.89
   port: 443
@@ -40,6 +42,21 @@ proxies:
     short-id: '31'
   servername: google.com
   client-fingerprint: chrome
+- name: 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - djkyc
+  server: 3h-kazakhstan1.09vpn.com
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  tls: true
+  servername: 3h-kazakhstan1.09vpn.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: 3h-kazakhstan1.09vpn.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -48,6 +65,7 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - djkyc
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - djkyc
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - djkyc
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -56,5 +74,6 @@ proxy-groups:
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 01 - djkyc
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 02 - djkyc
   - 🇰🇿 哈萨克斯坦 (Kazakhstan) 03 - djkyc
+  - 🇰🇿 哈萨克斯坦 (Kazakhstan) 04 - djkyc
 rules:
 - MATCH,PROXIES

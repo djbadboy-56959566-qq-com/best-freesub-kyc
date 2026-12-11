@@ -5,16 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 (Estonia) 01 - djkyc
-  server: render.com
-  port: 2095
+  server: ee-nts.meltun.org
+  port: 2053
   udp: true
   type: vless
-  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
-  network: httpupgrade
-  httpupgrade-opts:
-    path: /
-    headers:
-      Host: xn--alspeedtest.net.onlinewebsite24.ir
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: nLt7RwTvG21aZ04YygKD1cmE-wRTmS30EtDLmmqYvQk
+  servername: ee-nts.meltun.org
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 02 - djkyc
   server: 2.27.243.120
   port: 443
@@ -42,17 +43,18 @@ proxies:
     public-key: 8qiB_dtt6ydzp1NL6gz5lv5fhqD3ETXara54NDCUsTU
     short-id: 83ccdf1a74af46f1
   servername: 6afe6ft.ee1.hopnode.icu
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇪🇪 爱沙尼亚 (Estonia) 04 - djkyc
-  server: 196.198.111.206
-  port: 8443
+  server: 216.24.57.1
+  port: 2095
   udp: true
   type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  flow: xtls-rprx-vision
-  tls: true
-  servername: 6b128932-v4.cervantes.org.uk
-  skip-cert-verify: false
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
 proxy-groups:
 - name: PROXIES
   type: select
