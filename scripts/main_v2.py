@@ -71,6 +71,8 @@ SOURCE_URLS = [
     "https://raw.githubusercontent.com/ishalumi/proxy-node-collector/main/output/nodes_base64.txt",
     "https://gist.githubusercontent.com/shuaidaoya/9e5cf2749c0ce79932dd9229d9b4162b/raw/base64.txt",
     "https://raw.githubusercontent.com/twj0/subseek/refs/heads/master/data/sub_github.txt",
+    "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/network/isp/v2ray-base64-0001.txt",
+    "https://raw.githubusercontent.com/cheshi888/freesub-v2/main/output/residential-suspected.txt",
 ]
 
 OUTPUT_DIR = "output"
