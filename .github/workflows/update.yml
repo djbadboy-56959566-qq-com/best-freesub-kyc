@@ -77,6 +77,7 @@ jobs:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           JOB_STATUS: ${{ job.status }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: |
           python - << 'EOF'
           import os
@@ -94,6 +95,7 @@ jobs:
               exit(0)
 
           total = 0
+          raw_nodes = 0
           residential = 0
           filtered_risk = 0
           residential_mobile = 0
@@ -104,6 +106,10 @@ jobs:
               try:
                   with open(log_path, "r", encoding="utf-8", errors="ignore") as f:
                       content = f.read()
+
+                      match_raw = re.search(r"初始抓取总量[^\d]*(\d+)", content)
+                      if match_raw:
+                          raw_nodes = int(match_raw.group(1))
 
                       match_risk = re.search(r"MITM\s+劫持高风险节点已剔除[^\d]*(\d+)", content)
                       if match_risk:
@@ -188,25 +194,67 @@ jobs:
           else:
               region_text = "无"
 
-          status_icon = "✅ 成功" if job_status == "success" else "❌ 失败"
+          # 国家数量/列表: output/by-country + residential-by-country 合并统计,
+          # 按节点数倒序, 简码小写 (与 vpngate 通知同款)
+          def count_sub_file(path):
+              try:
+                  with open(path, "r", encoding="utf-8", errors="ignore") as f:
+                      raw = f.read().strip()
+              except Exception:
+                  return 0
+              if "://" in raw:
+                  return sum(1 for line in raw.splitlines() if line.strip())
+              try:
+                  import base64
+                  decoded = base64.b64decode(raw + "=" * (-len(raw) % 4)).decode("utf-8", "ignore")
+                  return sum(1 for line in decoded.splitlines() if line.strip())
+              except Exception:
+                  return 0
+
+          country_counts = {}
+          for d in ("output/by-country", "output/residential-by-country"):
+              try:
+                  for fn in os.listdir(d):
+                      if not fn.endswith(".txt") or fn.startswith(("clash-", "singbox-")):
+                          continue
+                      cc = fn[:-4].lower()
+                      n = count_sub_file(os.path.join(d, fn))
+                      if n:
+                          country_counts[cc] = country_counts.get(cc, 0) + n
+              except Exception as e:
+                  print(f"[!] 统计国家列表出错: {e}")
+          country_list = " ".join(cc for cc, _ in sorted(country_counts.items(), key=lambda x: (-x[1], x[0]))) or "未知"
+          country_count = len(country_counts)
+
+          repo = os.environ.get("GITHUB_REPOSITORY", "djbadboy-56959566-qq-com/best-freesub-kyc")
+          repo_url = f"https://github.com/{repo}"
+          if job_status == "success":
+              title = "✅ <b>Best-Freesub 节点检测与更新成功！</b>"
+          else:
+              title = "❌ <b>Best-Freesub 节点检测与更新失败！</b>"
 
           msg = (
-              f"<b>📢 Best-Freesub-djkyc订阅更新: {status_icon}</b>\n"
-              f"━━━━━━━━━━━━━━━━━━━\n"
-              f"📊 <b>全量节点:</b> <code>{total}</code>\n"
-              f"🏠 <b>家宽节点:</b> <code>{residential}</code>\n"
-              f"🌍 <b>家宽地区:</b> <code>{html.escape(region_text)}</code>\n"
-              f"🛡️ <b>劫持高风险节点已剔除:</b> <code>{filtered_risk}</code>\n"
-              f"📶 <b>家宽/移动网络节点:</b> <code>{residential_mobile}</code>\n"
-              f"💻 <b>普通(机房/CDN):</b> <code>{normal_cdn}</code>\n"
-              f"━━━━━━━━━━━━━━━━━━━"
+              f"{title}\n"
+              f"──────────────────────\n"
+              f"📥 获取原始节点: <code>{raw_nodes}</code>\n"
+              f"🟢 可用节点: <code>{total}</code>\n"
+              f"🏠 家宽节点: <code>{residential}</code>\n"
+              f"🌍 家宽地区: <code>{html.escape(region_text)}</code>\n"
+              f"📶 家宽/移动: <code>{residential_mobile}</code> | 💻 普通(机房/CDN): <code>{normal_cdn}</code>\n"
+              f"🛡️ 劫持高风险已剔除: <code>{filtered_risk}</code>\n"
+              f"🌍 国家数量: <code>{country_count}</code>\n"
+              f"🗺️ 国家列表: <code>{html.escape(country_list)}</code>\n"
+              f"──────────────────────\n"
+              f'🌍 平台: <a href="{repo_url}">{html.escape(repo)}</a>\n'
+              f'🌐 访问地址: <a href="{repo_url}">点击查看订阅页面</a>'
           )
 
           url = f"https://api.telegram.org/bot{token}/sendMessage"
           data = urllib.parse.urlencode({
               "chat_id": chat_id,
               "text": msg,
-              "parse_mode": "HTML"
+              "parse_mode": "HTML",
+              "disable_web_page_preview": "true"
           }).encode("utf-8")
 
           try:
