@@ -16,7 +16,7 @@ proxies:
     public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
     short-id: 67e88077ab331caa
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 - name: 🇹🇷 土耳其 (Turkey) 02 (移动家宽) - djkyc
   server: 188.132.174.106
   port: 443

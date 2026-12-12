@@ -6,6 +6,30 @@
     {
       "type": "hysteria2",
       "tag": "🇭🇰 中国香港 (Hong Kong) 01 - djkyc",
+      "server": "202.146.222.174",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "202.146.222.174",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - djkyc",
+      "server": "202.146.222.29",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - djkyc",
       "server": "202.146.222.54",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
@@ -17,79 +41,14 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 02 - djkyc",
-      "server": "202.146.222.174",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/oneclickvpnkeys",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 03 - djkyc",
+      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - djkyc",
       "server": "202.146.222.89",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "vk.com",
+        "server_name": "off",
         "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 04 - djkyc",
-      "server": "202.146.222.29",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 05 - djkyc",
-      "server": "hk01.nube.mirrorspeed.com",
-      "server_port": 443,
-      "uuid": "bc4f0c67-f53b-579f-b555-43fdcc192f00",
-      "tls": {
-        "enabled": true,
-        "server_name": "hk01.nube.mirrorspeed.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI",
-          "short_id": "644b6810b537edec"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 (Hong Kong) 06 - djkyc",
-      "server": "hk3n.wxgqlfx.vip",
-      "server_port": 35193,
-      "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE",
-          "short_id": "e8daed2d"
-        }
       }
     },
     {
@@ -100,9 +59,7 @@
         "🇭🇰 中国香港 (Hong Kong) 01 - djkyc",
         "🇭🇰 中国香港 (Hong Kong) 02 - djkyc",
         "🇭🇰 中国香港 (Hong Kong) 03 - djkyc",
-        "🇭🇰 中国香港 (Hong Kong) 04 - djkyc",
-        "🇭🇰 中国香港 (Hong Kong) 05 - djkyc",
-        "🇭🇰 中国香港 (Hong Kong) 06 - djkyc"
+        "🇭🇰 中国香港 (Hong Kong) 04 - djkyc"
       ]
     },
     {
@@ -112,9 +69,7 @@
         "🇭🇰 中国香港 (Hong Kong) 01 - djkyc",
         "🇭🇰 中国香港 (Hong Kong) 02 - djkyc",
         "🇭🇰 中国香港 (Hong Kong) 03 - djkyc",
-        "🇭🇰 中国香港 (Hong Kong) 04 - djkyc",
-        "🇭🇰 中国香港 (Hong Kong) 05 - djkyc",
-        "🇭🇰 中国香港 (Hong Kong) 06 - djkyc"
+        "🇭🇰 中国香港 (Hong Kong) 04 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
