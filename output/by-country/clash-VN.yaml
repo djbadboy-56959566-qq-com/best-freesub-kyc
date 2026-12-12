@@ -4,24 +4,23 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇦 乌克兰 (Ukraine) 01 - djkyc
-  server: 194.38.23.137
-  port: 51348
+- name: 🇻🇳 越南 (Vietnam) 01 - djkyc
+  server: 150.95.109.109
+  port: 2086
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
+  type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇦 乌克兰 (Ukraine) 01 - djkyc
+  - 🇻🇳 越南 (Vietnam) 01 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇦 乌克兰 (Ukraine) 01 - djkyc
+  - 🇻🇳 越南 (Vietnam) 01 - djkyc
 rules:
 - MATCH,PROXIES

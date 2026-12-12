@@ -26,28 +26,28 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 04 - djkyc
-  server: 23.162.152.245
-  port: 443
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ySGkGhr2sKHV
-- name: 🇫🇷 法国 (France) 05 - djkyc
   server: 167.17.64.22
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 06 - djkyc
-  server: 167.17.64.27
+- name: 🇫🇷 法国 (France) 05 - djkyc
+  server: 167.17.64.175
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 06 - djkyc
+  server: 23.162.152.245
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ySGkGhr2sKHV
 - name: 🇫🇷 法国 (France) 07 - djkyc
-  server: 172.99.189.142
+  server: 23.162.152.22
   port: 19999
   udp: true
   type: ss
@@ -61,44 +61,20 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 09 - djkyc
-  server: 23.162.152.22
+  server: 172.99.189.142
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇫🇷 法国 (France) 10 - djkyc
-  server: 152.228.162.19
-  port: 80
-  udp: true
-  type: vless
-  uuid: 5ce84688-f535-46ad-a512-37b17becf6ea
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: akamaized.net
-- name: 🇫🇷 法国 (France) 11 - djkyc
-  server: 167.17.64.175
+  server: 167.17.64.27
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇫🇷 法国 (France) 12 - djkyc
-  server: 62.210.91.10
-  port: 23576
-  udp: true
-  type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
-    short-id: '01'
-  servername: fuck.rkn
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 13 - djkyc
+- name: 🇫🇷 法国 (France) 11 - djkyc
   server: 62.210.91.2
   port: 23576
   udp: true
@@ -111,42 +87,37 @@ proxies:
     short-id: '01'
   servername: fuck.rkn
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 14 - djkyc
-  server: 51.77.217.70
-  port: 2053
-  udp: true
-  type: vless
-  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
-  tls: true
-  reality-opts:
-    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
-    short-id: a20cbc598110b179
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇫🇷 法国 (France) 15 - djkyc
-  server: 162.19.82.57
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 16 - djkyc
-  server: 51.255.37.164
+- name: 🇫🇷 法国 (France) 12 - djkyc
+  server: 13.36.234.11
   port: 443
   udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-fr-001.fastervpn.world
+  skip-cert-verify: true
+- name: 🇫🇷 法国 (France) 13 - djkyc
+  server: 62.210.91.10
+  port: 23576
+  udp: true
   type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 17 - djkyc
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  servername: fuck.rkn
+  client-fingerprint: ''
+- name: 🇫🇷 法国 (France) 14 - djkyc
+  server: 152.228.162.19
+  port: 80
+  udp: true
+  type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  network: ws
+  ws-opts:
+    path: /vless/
+- name: 🇫🇷 法国 (France) 15 - djkyc
   server: 46.105.222.153
   port: 1270
   udp: true
@@ -157,8 +128,31 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 16 - djkyc
+  server: 51.77.217.70
+  port: 2053
+  udp: true
+  type: vless
+  uuid: d4ff3428-d624-4ce6-837a-713b14d3841d
+  tls: true
+  reality-opts:
+    public-key: ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA
+    short-id: a20cbc598110b179
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 17 - djkyc
+  server: 162.19.82.57
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 18 - djkyc
-  server: 79.137.99.183
+  server: 46.105.222.155
   port: 1270
   udp: true
   type: vmess
@@ -169,15 +163,18 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 19 - djkyc
-  server: 13.36.234.11
-  port: 443
+  server: 23.162.152.127
+  port: 1270
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 13.36.234.11
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 20 - djkyc
-  server: 91.134.35.72
+  server: 46.105.222.156
   port: 1270
   udp: true
   type: vmess
@@ -188,6 +185,63 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇫🇷 法国 (France) 21 - djkyc
+  server: 79.137.99.183
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 22 - djkyc
+  server: 91.134.35.72
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 23 - djkyc
+  server: 152.228.162.19
+  port: 80
+  udp: true
+  type: vless
+  uuid: 5ce84688-f535-46ad-a512-37b17becf6ea
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: akamaized.net
+- name: 🇫🇷 法国 (France) 24 - djkyc
+  server: 167.17.64.42
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 25 - djkyc
+  server: 172.99.189.239
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇫🇷 法国 (France) 26 - djkyc
   server: 167.17.64.176
   port: 52014
   udp: true
@@ -200,41 +254,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 22 - djkyc
-  server: 46.105.222.156
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 23 - djkyc
-  server: edge.bookmai.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 24 - djkyc
-  server: 46.105.222.155
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 25 - djkyc
+- name: 🇫🇷 法国 (France) 27 - djkyc
   server: 172.99.189.133
   port: 52014
   udp: true
@@ -246,58 +266,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 26 - djkyc
-  server: 23.162.152.127
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 27 - djkyc
-  server: 167.17.64.42
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: random
 - name: 🇫🇷 法国 (France) 28 - djkyc
-  server: 194.122.84.180
+  server: edge.bookmai.com
   port: 443
   udp: true
   type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-  servername: fr3.starmy.store
-  client-fingerprint: chrome
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: firefox
 - name: 🇫🇷 法国 (France) 29 - djkyc
-  server: 195.216.168.101
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: random
-- name: 🇫🇷 法国 (France) 30 - djkyc
   server: 54.37.136.194
   port: 2053
   udp: true
@@ -309,51 +291,7 @@ proxies:
     short-id: c11f8da39d01266b
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 31 - djkyc
-  server: 172.99.189.239
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇫🇷 法国 (France) 32 - djkyc
-  server: 195.216.169.229
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: random
-- name: 🇫🇷 法国 (France) 33 - djkyc
-  server: 62.210.7.139
-  port: 60111
-  udp: true
-  type: hysteria2
-  password: github.com/Alvin9999-newpac/fanqiang
-  sni: 62.210.7.139
-  skip-cert-verify: true
-- name: 🇫🇷 法国 (France) 34 - djkyc
-  server: 46.8.220.11
-  port: 443
-  udp: true
-  type: vless
-  uuid: ca416814-a49f-4994-8558-b0475df6b217
-  tls: true
-  reality-opts:
-    public-key: xMdXe0EI3-KyvXxNfAVrSXJzBhTcmQ5735LfwlByq1Q
-    short-id: 4a6efd81
-  servername: tvsportslive.fr
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 35 - djkyc
+- name: 🇫🇷 法国 (France) 30 - djkyc
   server: 145.223.68.58
   port: 443
   udp: true
@@ -365,21 +303,8 @@ proxies:
     public-key: qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg
     short-id: a44ff7d2e80213c2
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇫🇷 法国 (France) 36 - djkyc
-  server: 195.216.169.182
-  port: 9543
-  udp: true
-  type: vless
-  uuid: 3d8554fe-5048-49cb-851c-b5f7074dd83b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
-    short-id: 123abcdf
-  servername: storage.yandexcloud.net
-  client-fingerprint: firefox
-- name: 🇫🇷 法国 (France) 37 - djkyc
+  client-fingerprint: chrome
+- name: 🇫🇷 法国 (France) 31 - djkyc
   server: 161.97.160.224
   port: 443
   udp: true
@@ -391,8 +316,8 @@ proxies:
     public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
     short-id: e6
   servername: passport.yandex.ru
-  client-fingerprint: chrome
-- name: 🇫🇷 法国 (France) 38 - djkyc
+  client-fingerprint: ''
+- name: 🇫🇷 法国 (France) 32 - djkyc
   server: 51.68.34.78
   port: 20275
   udp: true
@@ -440,12 +365,6 @@ proxy-groups:
   - 🇫🇷 法国 (France) 30 - djkyc
   - 🇫🇷 法国 (France) 31 - djkyc
   - 🇫🇷 法国 (France) 32 - djkyc
-  - 🇫🇷 法国 (France) 33 - djkyc
-  - 🇫🇷 法国 (France) 34 - djkyc
-  - 🇫🇷 法国 (France) 35 - djkyc
-  - 🇫🇷 法国 (France) 36 - djkyc
-  - 🇫🇷 法国 (France) 37 - djkyc
-  - 🇫🇷 法国 (France) 38 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -483,11 +402,5 @@ proxy-groups:
   - 🇫🇷 法国 (France) 30 - djkyc
   - 🇫🇷 法国 (France) 31 - djkyc
   - 🇫🇷 法国 (France) 32 - djkyc
-  - 🇫🇷 法国 (France) 33 - djkyc
-  - 🇫🇷 法国 (France) 34 - djkyc
-  - 🇫🇷 法国 (France) 35 - djkyc
-  - 🇫🇷 法国 (France) 36 - djkyc
-  - 🇫🇷 法国 (France) 37 - djkyc
-  - 🇫🇷 法国 (France) 38 - djkyc
 rules:
 - MATCH,PROXIES

@@ -5,20 +5,39 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - djkyc
-  server: 8.217.1.203
-  port: 8443
+  server: 202.146.222.54
+  port: 443
   udp: true
-  type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-  servername: www.apple.com
-  client-fingerprint: chrome
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - djkyc
-  server: 64.118.134.42
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https://t.me/oneclickvpnkeys
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 03 - djkyc
+  server: 202.146.222.89
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: vk.com
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 04 - djkyc
+  server: 202.146.222.29
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - djkyc
+  server: hk01.nube.mirrorspeed.com
   port: 443
   udp: true
   type: vless
@@ -28,41 +47,9 @@ proxies:
     public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
     short-id: 644b6810b537edec
   servername: hk01.nube.mirrorspeed.com
-  client-fingerprint: firefox
-- name: 🇭🇰 中国香港 (Hong Kong) 03 - djkyc
-  server: 202.146.222.174
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.174
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 04 - djkyc
-  server: 202.146.222.54
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 05 - djkyc
-  server: 202.146.222.89
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.89
-  skip-cert-verify: true
+  client-fingerprint: chrome
 - name: 🇭🇰 中国香港 (Hong Kong) 06 - djkyc
-  server: 202.146.222.29
-  port: 443
-  udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d2%b9%d2%af
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 (Hong Kong) 07 - djkyc
-  server: 156.226.168.221
+  server: hk3n.wxgqlfx.vip
   port: 35193
   udp: true
   type: vless
@@ -74,33 +61,6 @@ proxies:
     short-id: e8daed2d
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇭🇰 中国香港 (Hong Kong) 08 - djkyc
-  server: 87.242.127.127
-  port: 15297
-  udp: true
-  type: vless
-  uuid: 5b1501f6-e7a5-4a36-b9bc-ee7c883d5c84
-  tls: true
-  servername: it.amplik.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
-- name: 🇭🇰 中国香港 (Hong Kong) 09 - djkyc
-  server: 216.236.51.62
-  port: 1891
-  udp: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  tls: true
-  servername: senflarelink-node-ze0qm5.pages.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /flow=fp=chrome
-    headers:
-      Host: senflarelink-node-ze0qm5.pages.dev
 proxy-groups:
 - name: PROXIES
   type: select
@@ -112,9 +72,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - djkyc
   - 🇭🇰 中国香港 (Hong Kong) 05 - djkyc
   - 🇭🇰 中国香港 (Hong Kong) 06 - djkyc
-  - 🇭🇰 中国香港 (Hong Kong) 07 - djkyc
-  - 🇭🇰 中国香港 (Hong Kong) 08 - djkyc
-  - 🇭🇰 中国香港 (Hong Kong) 09 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -126,8 +83,5 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 04 - djkyc
   - 🇭🇰 中国香港 (Hong Kong) 05 - djkyc
   - 🇭🇰 中国香港 (Hong Kong) 06 - djkyc
-  - 🇭🇰 中国香港 (Hong Kong) 07 - djkyc
-  - 🇭🇰 中国香港 (Hong Kong) 08 - djkyc
-  - 🇭🇰 中国香港 (Hong Kong) 09 - djkyc
 rules:
 - MATCH,PROXIES
