@@ -5,20 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇰 中国香港 (Hong Kong) 01 - djkyc
-  server: 202.146.222.174
+  server: 64.118.134.42
   port: 443
   udp: true
-  type: hysteria2
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 202.146.222.174
-  skip-cert-verify: true
+  type: vless
+  uuid: bc4f0c67-f53b-579f-b555-43fdcc192f00
+  tls: true
+  reality-opts:
+    public-key: Oq1HPX278bBu6j5AQIcWnz8HH5K1Nb4xievD9pauGzI
+    short-id: 644b6810b537edec
+  servername: hk01.nube.mirrorspeed.com
+  client-fingerprint: chrome
 - name: 🇭🇰 中国香港 (Hong Kong) 02 - djkyc
-  server: 202.146.222.29
+  server: 202.146.222.89
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd
+  sni: 'off'
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 03 - djkyc
   server: 202.146.222.54
@@ -29,12 +33,20 @@ proxies:
   sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
 - name: 🇭🇰 中国香港 (Hong Kong) 04 - djkyc
-  server: 202.146.222.89
+  server: 202.146.222.29
   port: 443
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: 'off'
+  sni: 202.146.222.29
+  skip-cert-verify: true
+- name: 🇭🇰 中国香港 (Hong Kong) 05 - djkyc
+  server: 202.146.222.174
+  port: 443
+  udp: true
+  type: hysteria2
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  sni: 202.146.222.174
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -45,6 +57,7 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 - djkyc
   - 🇭🇰 中国香港 (Hong Kong) 03 - djkyc
   - 🇭🇰 中国香港 (Hong Kong) 04 - djkyc
+  - 🇭🇰 中国香港 (Hong Kong) 05 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,5 +67,6 @@ proxy-groups:
   - 🇭🇰 中国香港 (Hong Kong) 02 - djkyc
   - 🇭🇰 中国香港 (Hong Kong) 03 - djkyc
   - 🇭🇰 中国香港 (Hong Kong) 04 - djkyc
+  - 🇭🇰 中国香港 (Hong Kong) 05 - djkyc
 rules:
 - MATCH,PROXIES

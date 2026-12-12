@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇧🇾 白俄罗斯 (Belarus) 01 - djkyc",
-      "server": "176.108.255.143",
+      "tag": "🇬🇷 希腊 (Greece) 01 - djkyc",
+      "server": "85.90.197.220",
       "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
+      "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "by1.nfnpx.online",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "1oH_VauTGwZz_0J3ccHdhaQGpLkud-V4daxC0KASLD8",
-          "short_id": "105c8ced5e3ffd65"
+          "public_key": "biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4",
+          "short_id": "94acb54627612d43"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇾 白俄罗斯 (Belarus) 01 - djkyc"
+        "🇬🇷 希腊 (Greece) 01 - djkyc"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇾 白俄罗斯 (Belarus) 01 - djkyc"
+        "🇬🇷 希腊 (Greece) 01 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

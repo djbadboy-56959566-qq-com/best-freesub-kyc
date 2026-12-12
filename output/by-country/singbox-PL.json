@@ -7,37 +7,21 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 (Poland) 01 - djkyc",
       "server": "217.30.10.44",
-      "server_port": 9052,
-      "method": "aes-256-cfb",
-      "password": "jt2ekBNc9HuVtm2a"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 02 - djkyc",
-      "server": "217.30.10.44",
-      "server_port": 9099,
-      "method": "aes-256-cfb",
-      "password": "7heRqkPG3hg4UnRm"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 03 - djkyc",
-      "server": "217.30.10.44",
-      "server_port": 9041,
-      "method": "aes-256-cfb",
-      "password": "U6qnYRhfyDmn8sgn"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 04 - djkyc",
-      "server": "217.30.10.44",
       "server_port": 9095,
       "method": "aes-256-cfb",
       "password": "N7j3pdTYkKmsy8CR"
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 05 - djkyc",
+      "tag": "🇵🇱 波兰 (Poland) 02 - djkyc",
+      "server": "217.30.10.44",
+      "server_port": 9052,
+      "method": "aes-256-cfb",
+      "password": "jt2ekBNc9HuVtm2a"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 03 - djkyc",
       "server": "217.30.10.44",
       "server_port": 9076,
       "method": "aes-256-cfb",
@@ -45,34 +29,31 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 (Poland) 06 - djkyc",
+      "tag": "🇵🇱 波兰 (Poland) 04 - djkyc",
+      "server": "217.30.10.44",
+      "server_port": 9041,
+      "method": "aes-256-cfb",
+      "password": "U6qnYRhfyDmn8sgn"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 05 - djkyc",
       "server": "217.30.10.44",
       "server_port": 9063,
       "method": "aes-256-cfb",
       "password": "aQqJbtwFGcCCaeL3"
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 07 - djkyc",
-      "server": "144.31.171.20",
-      "server_port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 (Poland) 06 - djkyc",
+      "server": "217.30.10.44",
+      "server_port": 9099,
+      "method": "aes-256-cfb",
+      "password": "7heRqkPG3hg4UnRm"
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 08 - djkyc",
+      "tag": "🇵🇱 波兰 (Poland) 07 - djkyc",
       "server": "45.194.66.177",
       "server_port": 443,
       "uuid": "352a250d-080b-47b5-b7db-f9f8fa31c551",
@@ -89,31 +70,26 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 09 - djkyc",
-      "server": "103.112.70.144",
-      "server_port": 32812,
-      "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
+      "tag": "🇵🇱 波兰 (Poland) 08 - djkyc",
+      "server": "144.31.171.12",
+      "server_port": 443,
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
       "tls": {
         "enabled": true,
-        "server_name": "pl2.jetstoreapp.ru",
+        "server_name": "pl2.omgcloud.ru",
+        "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E",
-          "short_id": "d43a51d6b0196f97"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "9d0812dacc59"
+        "type": "grpc"
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 10 - djkyc",
+      "tag": "🇵🇱 波兰 (Poland) 09 - djkyc",
       "server": "fenjournal.novacelestia.live",
       "server_port": 443,
       "uuid": "48289373-b721-437e-88bf-643d4ba37d5f",
@@ -132,6 +108,27 @@
       "transport": {
         "type": "grpc",
         "service_name": "glush.pl.wifi.v1"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 (Poland) 10 - djkyc",
+      "server": "82.118.22.161",
+      "server_port": 443,
+      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
+          "short_id": "fa3ea655619a3e78"
+        }
       }
     },
     {
@@ -156,27 +153,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 (Poland) 12 - djkyc",
-      "server": "82.118.22.161",
-      "server_port": 443,
-      "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E",
-          "short_id": "fa3ea655619a3e78"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -191,8 +167,7 @@
         "🇵🇱 波兰 (Poland) 08 - djkyc",
         "🇵🇱 波兰 (Poland) 09 - djkyc",
         "🇵🇱 波兰 (Poland) 10 - djkyc",
-        "🇵🇱 波兰 (Poland) 11 - djkyc",
-        "🇵🇱 波兰 (Poland) 12 - djkyc"
+        "🇵🇱 波兰 (Poland) 11 - djkyc"
       ]
     },
     {
@@ -209,8 +184,7 @@
         "🇵🇱 波兰 (Poland) 08 - djkyc",
         "🇵🇱 波兰 (Poland) 09 - djkyc",
         "🇵🇱 波兰 (Poland) 10 - djkyc",
-        "🇵🇱 波兰 (Poland) 11 - djkyc",
-        "🇵🇱 波兰 (Poland) 12 - djkyc"
+        "🇵🇱 波兰 (Poland) 11 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
