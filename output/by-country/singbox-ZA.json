@@ -6,16 +6,13 @@
     {
       "type": "vless",
       "tag": "🇿🇦 南非 (South Africa) 01 - djkyc",
-      "server": "187.55.160.3",
+      "server": "187.55.160.179",
       "server_port": 443,
-      "uuid": "beba0174-8eaa-4061-b1db-ef1481a9b296",
+      "uuid": "69177c5d-f933-483e-adae-9f5b42af7e99",
       "tls": {
         "enabled": true,
-        "server_name": "heron-glade.cdn.cachefleet.com",
+        "server_name": "alder-fen.cdn.cachefleet.com",
         "insecure": false,
-        "alpn": [
-          "h2"
-        ],
         "utls": {
           "enabled": true,
           "fingerprint": "qq"
@@ -29,18 +26,18 @@
     {
       "type": "shadowsocks",
       "tag": "🇿🇦 南非 (South Africa) 02 - djkyc",
-      "server": "102.37.156.224",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "aduB9HGxQHjA2SBMRjkHX6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇿🇦 南非 (South Africa) 03 - djkyc",
       "server": "102.133.165.160",
       "server_port": 16233,
       "method": "chacha20-ietf-poly1305",
       "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇿🇦 南非 (South Africa) 03 - djkyc",
+      "server": "102.37.156.224",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "aduB9HGxQHjA2SBMRjkHX6"
     },
     {
       "type": "selector",
