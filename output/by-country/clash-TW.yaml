@@ -18,15 +18,7 @@ proxies:
   udp: true
   type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  sni: https://t.me/WangCai2🇨🇳
-  skip-cert-verify: true
-- name: 🇹🇼 中国台湾 (Taiwan) 03 - djkyc
-  server: vv.woyaosongwaimai.top
-  port: 55005
-  udp: true
-  type: anytls
-  password: 1366755a-391c-4625-a12b-4237a6e5a5a2
-  sni: tw2.jueduibupao.top
+  sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
@@ -35,7 +27,6 @@ proxy-groups:
   - AUTO
   - 🇹🇼 中国台湾 (Taiwan) 01 - djkyc
   - 🇹🇼 中国台湾 (Taiwan) 02 - djkyc
-  - 🇹🇼 中国台湾 (Taiwan) 03 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -43,6 +34,5 @@ proxy-groups:
   proxies:
   - 🇹🇼 中国台湾 (Taiwan) 01 - djkyc
   - 🇹🇼 中国台湾 (Taiwan) 02 - djkyc
-  - 🇹🇼 中国台湾 (Taiwan) 03 - djkyc
 rules:
 - MATCH,PROXIES
