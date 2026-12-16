@@ -11,28 +11,6 @@ proxies:
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 02 - djkyc
-  server: 95.216.27.15
-  port: 2054
-  udp: true
-  type: vless
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  tls: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 03 - djkyc
-  server: 95.216.27.15
-  port: 8444
-  udp: true
-  type: hysteria2
-  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
-- name: 🇫🇮 芬兰 (Finland) 04 - djkyc
   server: 109.172.54.170
   port: 8443
   udp: true
@@ -45,20 +23,7 @@ proxies:
     short-id: 36a7c1d53916950c
   servername: fi.illusion-vpn.ru
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 05 - djkyc
-  server: 196.196.204.171
-  port: 443
-  udp: true
-  type: vless
-  uuid: 804a5943-d73a-4961-aebc-aa73c8d6515c
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-  servername: f0d6a8t.fi11.hopnode.icu
-  client-fingerprint: firefox
-- name: 🇫🇮 芬兰 (Finland) 06 - djkyc
+- name: 🇫🇮 芬兰 (Finland) 03 - djkyc
   server: 77.83.247.149
   port: 443
   udp: true
@@ -71,6 +36,76 @@ proxies:
     short-id: 1b430b2d
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 04 - djkyc
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 (Finland) 05 - djkyc
+  server: 95.216.27.15
+  port: 2054
+  udp: true
+  type: vless
+  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
+  tls: true
+  reality-opts:
+    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
+    short-id: abc0f18b2c98bc7e
+  servername: www.google.com
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 06 - djkyc
+  server: 95.216.27.15
+  port: 8444
+  udp: true
+  type: hysteria2
+  password: capadm258b1ab7:C4wYg47vEaPHbS7sk8CVhbXO
+  sni: vpn.local
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: RdUhzis2KPCYxV3y
+- name: 🇫🇮 芬兰 (Finland) 07 - djkyc
+  server: 77.232.140.7
+  port: 443
+  udp: true
+  type: vless
+  uuid: 50414e45-4c5f-5a45-5553-5a447647929f
+  tls: true
+  servername: bbz1x6eau6gs.88bahpu62r.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/5a447647929ffp=chrome
+    headers:
+      Host: bbz1x6eau6gs.88bahpu62r.workers.dev
+- name: 🇫🇮 芬兰 (Finland) 08 - djkyc
+  server: fi12.h1cloud.net
+  port: 25346
+  udp: true
+  type: vless
+  uuid: eb49d7c0-b97f-470a-86eb-323587467980
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 9QqUN8qVyrxdgyhtMiD_-H9NO7iTTMi9y7mG1OmNv1w
+    short-id: f4b172a5760c2a5a
+  servername: cdn-fi.floweb.club
+  client-fingerprint: chrome
+- name: 🇫🇮 芬兰 (Finland) 09 - djkyc
+  server: 196.196.204.171
+  port: 443
+  udp: true
+  type: vless
+  uuid: 804a5943-d73a-4961-aebc-aa73c8d6515c
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
+  servername: f0d6a8t.fi11.hopnode.icu
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -82,6 +117,9 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 04 - djkyc
   - 🇫🇮 芬兰 (Finland) 05 - djkyc
   - 🇫🇮 芬兰 (Finland) 06 - djkyc
+  - 🇫🇮 芬兰 (Finland) 07 - djkyc
+  - 🇫🇮 芬兰 (Finland) 08 - djkyc
+  - 🇫🇮 芬兰 (Finland) 09 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -93,5 +131,8 @@ proxy-groups:
   - 🇫🇮 芬兰 (Finland) 04 - djkyc
   - 🇫🇮 芬兰 (Finland) 05 - djkyc
   - 🇫🇮 芬兰 (Finland) 06 - djkyc
+  - 🇫🇮 芬兰 (Finland) 07 - djkyc
+  - 🇫🇮 芬兰 (Finland) 08 - djkyc
+  - 🇫🇮 芬兰 (Finland) 09 - djkyc
 rules:
 - MATCH,PROXIES

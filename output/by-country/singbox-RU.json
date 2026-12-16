@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇷🇺 俄罗斯 (Russia) 01 - djkyc",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
-    },
-    {
       "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
+      "tag": "🇷🇺 俄罗斯 (Russia) 01 - djkyc",
       "server": "222.167.237.177",
       "server_port": 443,
       "uuid": "f4a16e97-d212-4693-aca6-156e7ae21d28",
@@ -21,9 +13,13 @@
         "enabled": true,
         "server_name": "myrtle-sound.cdn.cachefleet.com",
         "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
@@ -32,91 +28,16 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
+      "server": "130.49.189.158",
+      "server_port": 43558,
+      "method": "chacha20-ietf-poly1305",
+      "password": "0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw="
+    },
+    {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
-      "server": "185.178.208.167",
-      "server_port": 443,
-      "uuid": "22d00afb-5cfd-0001-b0f1-f5905bd9b6af",
-      "tls": {
-        "enabled": true,
-        "server_name": "bioton-trade.ru",
-        "insecure": true,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/session-ws",
-        "headers": {
-          "Host": "fade.api.14887277.xyz"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
-      "server": "92.243.66.100",
-      "server_port": 443,
-      "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
-      "tls": {
-        "enabled": true,
-        "server_name": "3ac64dg.msk5.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": ""
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "4nhF89BIEKCqs1qhHMVjYYh-cxtyd1_OlSQ43szlLn0",
-          "short_id": "36042356472229fd"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "df15f9ab7ee1"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
-      "server": "80.66.79.158",
-      "server_port": 443,
-      "uuid": "70dbe40d-1974-49ab-a293-cf6063298321",
-      "tls": {
-        "enabled": true,
-        "server_name": "90ac46t.msk1.safetunn.shop",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24",
-          "short_id": "ec25ece1e3a2ca63"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
-      "server": "188.130.233.23",
-      "server_port": 8506,
-      "uuid": "878df5a3-3743-433b-b8cf-8120fc62000b",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "loravu.karzino-connected.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 俄罗斯 (Russia) 07 - djkyc",
       "server": "159.194.229.179",
       "server_port": 443,
       "uuid": "110bbb92-bdb1-4970-8989-7b2c6e5a1762",
@@ -126,12 +47,33 @@
         "server_name": "static.rutube.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "zTH3m7h5RrVagZ5WnwEEoJIpFhHFW0bcKKf68h7eMno",
           "short_id": "00000000"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
+      "server": "109.248.239.172",
+      "server_port": 443,
+      "uuid": "0ee37a27-ce91-03e9-8861-03a55aad1b40",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "mail.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "gmlobgQrH81aq95COCkQwq-okFbOPxTFQkwx0_7ORVA",
+          "short_id": "df52bcc58115a930"
         }
       }
     },
@@ -143,10 +85,7 @@
         "🇷🇺 俄罗斯 (Russia) 01 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 07 - djkyc"
+        "🇷🇺 俄罗斯 (Russia) 04 - djkyc"
       ]
     },
     {
@@ -156,10 +95,7 @@
         "🇷🇺 俄罗斯 (Russia) 01 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 02 - djkyc",
         "🇷🇺 俄罗斯 (Russia) 03 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 04 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 05 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 06 - djkyc",
-        "🇷🇺 俄罗斯 (Russia) 07 - djkyc"
+        "🇷🇺 俄罗斯 (Russia) 04 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

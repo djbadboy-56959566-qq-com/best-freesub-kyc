@@ -4,27 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇪🇪 爱沙尼亚 (Estonia) 01 - djkyc
-  server: 196.198.111.205
-  port: 8443
+- name: 🇵🇭 菲律宾 (Philippines) 01 - djkyc
+  server: 217.119.143.10
+  port: 1270
   udp: true
-  type: vless
-  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
-  flow: xtls-rprx-vision
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  servername: 6b128932-v4.cervantes.org.uk
+  servername: xmfhlpy.com
   skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 - djkyc
+  - 🇵🇭 菲律宾 (Philippines) 01 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 (Estonia) 01 - djkyc
+  - 🇵🇭 菲律宾 (Philippines) 01 - djkyc
 rules:
 - MATCH,PROXIES
