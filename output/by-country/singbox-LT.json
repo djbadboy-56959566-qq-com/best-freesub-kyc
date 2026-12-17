@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 01 - djkyc",
-      "server": "195.238.126.20",
-      "server_port": 9045,
-      "method": "aes-256-cfb",
-      "password": "Lp27rqyJq72bZsqX"
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - djkyc",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 01 - djkyc",
       "server": "87.86.208.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -33,8 +25,24 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 02 - djkyc",
+      "server": "195.238.126.20",
+      "server_port": 9045,
+      "method": "aes-256-cfb",
+      "password": "Lp27rqyJq72bZsqX"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 03 - djkyc",
+      "server": "195.238.126.20",
+      "server_port": 9078,
+      "method": "aes-256-cfb",
+      "password": "JCJpbRbQZNw9XFZG"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 04 - djkyc",
       "server": "87.86.208.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -47,19 +55,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 04 - djkyc",
-      "server": "195.238.126.20",
-      "server_port": 9068,
-      "method": "aes-256-cfb",
-      "password": "mwgRg9hRq3b4Qnwb"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 05 - djkyc",
       "server": "195.238.126.20",
-      "server_port": 9078,
+      "server_port": 9012,
       "method": "aes-256-cfb",
-      "password": "JCJpbRbQZNw9XFZG"
+      "password": "xaupMUvhptwxdDUg"
     },
     {
       "type": "shadowsocks",
@@ -81,14 +81,22 @@
       "type": "shadowsocks",
       "tag": "🇱🇹 立陶宛 (Lithuania) 08 - djkyc",
       "server": "195.238.126.20",
-      "server_port": 9002,
+      "server_port": 9068,
       "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
+      "password": "mwgRg9hRq3b4Qnwb"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 09 - djkyc",
+      "server": "195.238.126.20",
+      "server_port": 9008,
+      "method": "aes-256-cfb",
+      "password": "y9VURyNzJWNRYEGQ"
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 09 - djkyc",
-      "server": "82.24.145.123",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 10 - djkyc",
+      "server": "109.66.98.76",
       "server_port": 443,
       "uuid": "98ee4378-7ea1-4578-ba6d-c3bbe1d615bb",
       "tls": {
@@ -96,7 +104,7 @@
         "server_name": "ac41bet.lt1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -107,8 +115,25 @@
     },
     {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 (Lithuania) 10 - djkyc",
-      "server": "45.88.183.55",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 11 - djkyc",
+      "server": "84.32.215.106",
+      "server_port": 443,
+      "uuid": "72bbc413-5e5a-4ccc-900e-6be220b0de03",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "app.streamru19.net",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 12 - djkyc",
+      "server": "84.75.64.61",
       "server_port": 443,
       "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
       "tls": {
@@ -139,7 +164,9 @@
         "🇱🇹 立陶宛 (Lithuania) 07 - djkyc",
         "🇱🇹 立陶宛 (Lithuania) 08 - djkyc",
         "🇱🇹 立陶宛 (Lithuania) 09 - djkyc",
-        "🇱🇹 立陶宛 (Lithuania) 10 - djkyc"
+        "🇱🇹 立陶宛 (Lithuania) 10 - djkyc",
+        "🇱🇹 立陶宛 (Lithuania) 11 - djkyc",
+        "🇱🇹 立陶宛 (Lithuania) 12 - djkyc"
       ]
     },
     {
@@ -155,7 +182,9 @@
         "🇱🇹 立陶宛 (Lithuania) 07 - djkyc",
         "🇱🇹 立陶宛 (Lithuania) 08 - djkyc",
         "🇱🇹 立陶宛 (Lithuania) 09 - djkyc",
-        "🇱🇹 立陶宛 (Lithuania) 10 - djkyc"
+        "🇱🇹 立陶宛 (Lithuania) 10 - djkyc",
+        "🇱🇹 立陶宛 (Lithuania) 11 - djkyc",
+        "🇱🇹 立陶宛 (Lithuania) 12 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
