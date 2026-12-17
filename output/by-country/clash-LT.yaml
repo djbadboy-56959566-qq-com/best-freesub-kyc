@@ -16,22 +16,40 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: firefox
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - djkyc
-  server: 195.238.126.20
-  port: 9045
+  server: 87.86.208.8
+  port: 1270
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: Lp27rqyJq72bZsqX
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - djkyc
-  server: 195.238.126.20
-  port: 9078
+  server: 195.238.126.84
+  port: 9039
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: JCJpbRbQZNw9XFZG
+  password: qYEN5HX4JKeVCdEC
 - name: 🇱🇹 立陶宛 (Lithuania) 04 - djkyc
+  server: 195.238.126.20
+  port: 9011
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: M3t2ZEQcMGRWBjRa
+- name: 🇱🇹 立陶宛 (Lithuania) 05 - djkyc
+  server: 195.238.126.20
+  port: 9068
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mwgRg9hRq3b4Qnwb
+- name: 🇱🇹 立陶宛 (Lithuania) 06 - djkyc
   server: 87.86.208.15
   port: 11371
   udp: true
@@ -42,34 +60,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - djkyc
+- name: 🇱🇹 立陶宛 (Lithuania) 07 - djkyc
   server: 195.238.126.20
-  port: 9012
+  port: 9045
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: xaupMUvhptwxdDUg
-- name: 🇱🇹 立陶宛 (Lithuania) 06 - djkyc
+  password: Lp27rqyJq72bZsqX
+- name: 🇱🇹 立陶宛 (Lithuania) 08 - djkyc
   server: 195.238.126.20
   port: 9086
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: 37Z4TFCYhfxcpc9Q
-- name: 🇱🇹 立陶宛 (Lithuania) 07 - djkyc
-  server: 195.238.126.20
-  port: 9011
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-- name: 🇱🇹 立陶宛 (Lithuania) 08 - djkyc
-  server: 195.238.126.20
-  port: 9068
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: mwgRg9hRq3b4Qnwb
 - name: 🇱🇹 立陶宛 (Lithuania) 09 - djkyc
   server: 195.238.126.20
   port: 9008
@@ -90,17 +94,6 @@ proxies:
   servername: ac41bet.lt1.hopnode.icu
   client-fingerprint: firefox
 - name: 🇱🇹 立陶宛 (Lithuania) 11 - djkyc
-  server: 84.32.215.106
-  port: 443
-  udp: true
-  type: vless
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
-  flow: xtls-rprx-vision
-  tls: true
-  servername: app.streamru19.net
-  skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇱🇹 立陶宛 (Lithuania) 12 - djkyc
   server: 84.75.64.61
   port: 443
   udp: true
@@ -128,7 +121,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 09 - djkyc
   - 🇱🇹 立陶宛 (Lithuania) 10 - djkyc
   - 🇱🇹 立陶宛 (Lithuania) 11 - djkyc
-  - 🇱🇹 立陶宛 (Lithuania) 12 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -145,6 +137,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 09 - djkyc
   - 🇱🇹 立陶宛 (Lithuania) 10 - djkyc
   - 🇱🇹 立陶宛 (Lithuania) 11 - djkyc
-  - 🇱🇹 立陶宛 (Lithuania) 12 - djkyc
 rules:
 - MATCH,PROXIES

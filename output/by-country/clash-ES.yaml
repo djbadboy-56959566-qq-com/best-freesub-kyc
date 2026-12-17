@@ -6,67 +6,67 @@ log-level: info
 proxies:
 - name: 🇪🇸 西班牙 (Spain) 01 - djkyc
   server: 5.188.181.201
-  port: 9000
+  port: 9041
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: a3GFYt36Sm82Vys9
+  password: U6qnYRhfyDmn8sgn
 - name: 🇪🇸 西班牙 (Spain) 02 - djkyc
   server: 5.188.181.201
-  port: 9027
+  port: 9040
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
+  password: p9z5BVADH2YFs3MN
 - name: 🇪🇸 西班牙 (Spain) 03 - djkyc
   server: 5.188.181.201
-  port: 9030
+  port: 9001
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
+  password: UkXRsXvR6buDMG2Y
 - name: 🇪🇸 西班牙 (Spain) 04 - djkyc
   server: 5.188.181.201
-  port: 9011
+  port: 9037
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
+  password: TN2YqghxeFDKZfLU
 - name: 🇪🇸 西班牙 (Spain) 05 - djkyc
-  server: 5.188.181.201
-  port: 9042
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-- name: 🇪🇸 西班牙 (Spain) 06 - djkyc
-  server: 5.188.181.201
-  port: 9020
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: BNmAXXxAHYpTRdzu
-- name: 🇪🇸 西班牙 (Spain) 07 - djkyc
   server: 5.188.181.201
   port: 9029
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: dU3DSNS8wYPXzEKw
-- name: 🇪🇸 西班牙 (Spain) 08 - djkyc
-  server: 108.181.121.178
-  port: 443
+- name: 🇪🇸 西班牙 (Spain) 06 - djkyc
+  server: 5.188.181.201
+  port: 9019
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: WSyL4XTwNsdv
-- name: 🇪🇸 西班牙 (Spain) 09 - djkyc
+  cipher: aes-256-cfb
+  password: GA9KzeEgvfxNrgmM
+- name: 🇪🇸 西班牙 (Spain) 07 - djkyc
   server: 93.177.115.81
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 (Spain) 08 - djkyc
+  server: 5.188.181.201
+  port: 9031
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: BwcAUZk8hUFAkDGN
+- name: 🇪🇸 西班牙 (Spain) 09 - djkyc
+  server: 5.188.181.201
+  port: 9031
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: BwcAUZk8hUFAkDGN
 - name: 🇪🇸 西班牙 (Spain) 10 - djkyc
   server: 93.177.115.9
   port: 19999
@@ -75,42 +75,33 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 11 - djkyc
-  server: 5.188.181.201
-  port: 9003
+  server: 62.93.179.119
+  port: 19999
   udp: true
   type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇪🇸 西班牙 (Spain) 12 - djkyc
-  server: 212.227.235.66
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 06b21aa9-65fe-4896-b0b6-a72182e1ed8a
-  tls: true
-  reality-opts:
-    public-key: vXr6yPHRK6IKYGTf5sKTBAbdQg3OJWeDFemYUFYXlTU
-    short-id: 385366c80310403d
-  servername: www.apple.com
-  client-fingerprint: ios
-- name: 🇪🇸 西班牙 (Spain) 13 - djkyc
   server: 108.181.121.170
   port: 443
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-- name: 🇪🇸 西班牙 (Spain) 14 - djkyc
-  server: 151.247.78.24
-  port: 11371
+- name: 🇪🇸 西班牙 (Spain) 13 - djkyc
+  server: 80.174.120.18
+  port: 19999
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸 西班牙 (Spain) 14 - djkyc
+  server: 108.181.121.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
 - name: 🇪🇸 西班牙 (Spain) 15 - djkyc
   server: 80.174.120.17
   port: 1270
@@ -123,6 +114,70 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇪🇸 西班牙 (Spain) 16 - djkyc
+  server: 151.247.78.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇪🇸 西班牙 (Spain) 17 - djkyc
+  server: 5.188.181.201
+  port: 9003
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: JdmRK9gMEqFgs8nP
+- name: 🇪🇸 西班牙 (Spain) 18 - djkyc
+  server: 151.247.78.52
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- name: 🇪🇸 西班牙 (Spain) 19 - djkyc
+  server: 93.177.115.7
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇪🇸 西班牙 (Spain) 20 - djkyc
+  server: 5.188.181.201
+  port: 9000
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: a3GFYt36Sm82Vys9
+- name: 🇪🇸 西班牙 (Spain) 21 - djkyc
+  server: 93.177.115.43
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: random
+- name: 🇪🇸 西班牙 (Spain) 22 - djkyc
   server: 46.28.71.247
   port: 443
   udp: true
@@ -134,7 +189,7 @@ proxies:
     public-key: v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE
     short-id: 0dfc23fe80778c00
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -156,6 +211,12 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 14 - djkyc
   - 🇪🇸 西班牙 (Spain) 15 - djkyc
   - 🇪🇸 西班牙 (Spain) 16 - djkyc
+  - 🇪🇸 西班牙 (Spain) 17 - djkyc
+  - 🇪🇸 西班牙 (Spain) 18 - djkyc
+  - 🇪🇸 西班牙 (Spain) 19 - djkyc
+  - 🇪🇸 西班牙 (Spain) 20 - djkyc
+  - 🇪🇸 西班牙 (Spain) 21 - djkyc
+  - 🇪🇸 西班牙 (Spain) 22 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -177,5 +238,11 @@ proxy-groups:
   - 🇪🇸 西班牙 (Spain) 14 - djkyc
   - 🇪🇸 西班牙 (Spain) 15 - djkyc
   - 🇪🇸 西班牙 (Spain) 16 - djkyc
+  - 🇪🇸 西班牙 (Spain) 17 - djkyc
+  - 🇪🇸 西班牙 (Spain) 18 - djkyc
+  - 🇪🇸 西班牙 (Spain) 19 - djkyc
+  - 🇪🇸 西班牙 (Spain) 20 - djkyc
+  - 🇪🇸 西班牙 (Spain) 21 - djkyc
+  - 🇪🇸 西班牙 (Spain) 22 - djkyc
 rules:
 - MATCH,PROXIES
