@@ -20,83 +20,41 @@ proxies:
   password: 9eeJ2fwnZA5Fxgz8
 - name: 🇧🇬 保加利亚 (Bulgaria) 03 - djkyc
   server: 213.183.63.60
-  port: 9066
+  port: 9085
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 2KUaE2a8NWTvuCZ3
+  password: 9ej82EKe2gq7gLAM
 - name: 🇧🇬 保加利亚 (Bulgaria) 04 - djkyc
   server: 213.183.63.60
-  port: 9030
+  port: 9098
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: GeregetR8cvQHzYr
+  password: aLpQtfEZe445QyHk
 - name: 🇧🇬 保加利亚 (Bulgaria) 05 - djkyc
-  server: 213.183.63.60
-  port: 9054
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: VcFuyXvND2yQWSFY
-- name: 🇧🇬 保加利亚 (Bulgaria) 06 - djkyc
-  server: 213.183.63.60
-  port: 9098
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: aLpQtfEZe445QyHk
-- name: 🇧🇬 保加利亚 (Bulgaria) 07 - djkyc
-  server: 213.183.63.60
-  port: 9098
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: aLpQtfEZe445QyHk
-- name: 🇧🇬 保加利亚 (Bulgaria) 08 - djkyc
-  server: 213.183.63.60
-  port: 9098
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: aLpQtfEZe445QyHk
-- name: 🇧🇬 保加利亚 (Bulgaria) 09 - djkyc
-  server: 213.183.63.60
-  port: 9061
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: 4R3hUfZ2FHhDmNcP
-- name: 🇧🇬 保加利亚 (Bulgaria) 10 - djkyc
-  server: 213.183.63.60
-  port: 9029
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
-- name: 🇧🇬 保加利亚 (Bulgaria) 11 - djkyc
-  server: 213.183.63.60
-  port: 9064
-  udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: cp8pRSUAyLhTfVWH
-- name: 🇧🇬 保加利亚 (Bulgaria) 12 - djkyc
   server: 213.183.63.60
   port: 9049
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: PRBf4BS2HvJqtWxY
-- name: 🇧🇬 保加利亚 (Bulgaria) 13 - djkyc
+- name: 🇧🇬 保加利亚 (Bulgaria) 06 - djkyc
   server: 213.183.63.60
-  port: 9029
+  port: 9061
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: dU3DSNS8wYPXzEKw
-- name: 🇧🇬 保加利亚 (Bulgaria) 14 - djkyc
-  server: 82.22.99.6
+  password: 4R3hUfZ2FHhDmNcP
+- name: 🇧🇬 保加利亚 (Bulgaria) 07 - djkyc
+  server: 213.183.63.60
+  port: 9030
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: GeregetR8cvQHzYr
+- name: 🇧🇬 保加利亚 (Bulgaria) 08 - djkyc
+  server: 82.22.99.15
   port: 11371
   udp: true
   type: vmess
@@ -106,7 +64,14 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇬 保加利亚 (Bulgaria) 15 - djkyc
+- name: 🇧🇬 保加利亚 (Bulgaria) 09 - djkyc
+  server: 213.183.63.60
+  port: 9054
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: VcFuyXvND2yQWSFY
+- name: 🇧🇬 保加利亚 (Bulgaria) 10 - djkyc
   server: leviko-bg4799.shopingggg.ir
   port: 443
   udp: true
@@ -134,11 +99,6 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 08 - djkyc
   - 🇧🇬 保加利亚 (Bulgaria) 09 - djkyc
   - 🇧🇬 保加利亚 (Bulgaria) 10 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 11 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 12 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 13 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 14 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 15 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -154,10 +114,5 @@ proxy-groups:
   - 🇧🇬 保加利亚 (Bulgaria) 08 - djkyc
   - 🇧🇬 保加利亚 (Bulgaria) 09 - djkyc
   - 🇧🇬 保加利亚 (Bulgaria) 10 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 11 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 12 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 13 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 14 - djkyc
-  - 🇧🇬 保加利亚 (Bulgaria) 15 - djkyc
 rules:
 - MATCH,PROXIES

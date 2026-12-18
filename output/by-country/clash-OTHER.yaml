@@ -5,106 +5,64 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - djkyc
-  server: cloudflare.dev
-  port: 443
-  udp: true
-  type: vless
-  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
-  tls: true
-  servername: xtdp.akaram-5624-cba.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /syncfp=chrome
-    headers:
-      Host: xtdp.akaram-5624-cba.workers.dev
-- name: 🌐 其他地区 (Other) 02 - djkyc
-  server: a2c.ir
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
-  tls: true
-  servername: flow-turbo-727.deloy10120.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: flow-turbo-727.deloy10120.workers.dev
-- name: 🌐 其他地区 (Other) 03 - djkyc
-  server: a2c.ir
-  port: 443
-  udp: true
-  type: vless
-  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
-  tls: true
-  servername: flow-turbo-727.deloy10120.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: flow-turbo-727.deloy10120.workers.dev
-- name: 🌐 其他地区 (Other) 04 - djkyc
-  server: 172.66.44.42
-  port: 443
-  udp: true
-  type: vless
-  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
-  tls: true
-  servername: guduz-tmvr.fggf2026.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: ios
-  network: ws
-  ws-opts:
-    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
-    headers:
-      Host: guduz-tmvr.fggf2026.workers.dev
-- name: 🌐 其他地区 (Other) 05 - djkyc
-  server: 172.66.44.42
-  port: 443
-  udp: true
-  type: vless
-  uuid: d394eddd-cbc3-4576-8f75-b40bde92d08e
-  tls: true
-  servername: guduz-tmvr.fggf2026.workers.dev
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /stream/DEVCOP/b40bde92d08e/loc-0?ed=2048
-    headers:
-      Host: guduz-tmvr.fggf2026.workers.dev
-- name: 🌐 其他地区 (Other) 06 - djkyc
-  server: 104.16.231.132
-  port: 443
-  udp: true
-  type: vless
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
-  tls: true
-  servername: lay-prairie-corporation-lines.trycloudflare.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /AXiiovrXQp
-    headers:
-      Host: lay-prairie-corporation-lines.trycloudflare.com
-- name: 🌐 其他地区 (Other) 07 - djkyc
-  server: 104.17.0.1
-  port: 80
+  server: 104.26.0.1
+  port: 8443
   udp: true
   type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
   alterId: 0
   cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /ws
+    path: /lMnsZUN4/
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 02 - djkyc
+  server: 104.26.0.1
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 03 - djkyc
+  server: 104.17.0.1
+  port: 8443
+  udp: true
+  type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 04 - djkyc
+  server: 104.19.45.195
+  port: 2052
+  udp: true
+  type: vless
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -114,9 +72,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - djkyc
   - 🌐 其他地区 (Other) 03 - djkyc
   - 🌐 其他地区 (Other) 04 - djkyc
-  - 🌐 其他地区 (Other) 05 - djkyc
-  - 🌐 其他地区 (Other) 06 - djkyc
-  - 🌐 其他地区 (Other) 07 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -126,8 +81,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - djkyc
   - 🌐 其他地区 (Other) 03 - djkyc
   - 🌐 其他地区 (Other) 04 - djkyc
-  - 🌐 其他地区 (Other) 05 - djkyc
-  - 🌐 其他地区 (Other) 06 - djkyc
-  - 🌐 其他地区 (Other) 07 - djkyc
 rules:
 - MATCH,PROXIES

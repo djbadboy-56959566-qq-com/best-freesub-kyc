@@ -27,6 +27,19 @@
     {
       "type": "vmess",
       "tag": "🇹🇯 TJ 02 - djkyc",
+      "server": "186.241.190.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇯 TJ 03 - djkyc",
       "server": "186.241.190.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -39,7 +52,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇯 TJ 03 - djkyc",
+      "tag": "🇹🇯 TJ 04 - djkyc",
       "server": "186.241.190.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -49,7 +62,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -60,7 +73,20 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇯 TJ 04 - djkyc",
+      "tag": "🇹🇯 TJ 05 - djkyc",
+      "server": "186.241.190.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇯 TJ 06 - djkyc",
       "server": "186.241.190.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -79,7 +105,9 @@
         "🇹🇯 TJ 01 - djkyc",
         "🇹🇯 TJ 02 - djkyc",
         "🇹🇯 TJ 03 - djkyc",
-        "🇹🇯 TJ 04 - djkyc"
+        "🇹🇯 TJ 04 - djkyc",
+        "🇹🇯 TJ 05 - djkyc",
+        "🇹🇯 TJ 06 - djkyc"
       ]
     },
     {
@@ -89,7 +117,9 @@
         "🇹🇯 TJ 01 - djkyc",
         "🇹🇯 TJ 02 - djkyc",
         "🇹🇯 TJ 03 - djkyc",
-        "🇹🇯 TJ 04 - djkyc"
+        "🇹🇯 TJ 04 - djkyc",
+        "🇹🇯 TJ 05 - djkyc",
+        "🇹🇯 TJ 06 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
