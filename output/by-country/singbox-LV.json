@@ -36,7 +36,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -48,6 +48,19 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 03 - djkyc",
+      "server": "87.82.206.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - djkyc",
       "server": "87.82.206.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -60,8 +73,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 04 - djkyc",
-      "server": "87.82.206.15",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - djkyc",
+      "server": "87.82.206.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -72,21 +85,9 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇱🇻 拉脱维亚 (Latvia) 05 - djkyc",
-      "server": "104.165.205.42",
-      "server_port": 8443,
-      "password": "54d2f622-fd71-4f5f-8813-832b68f4ca3b",
-      "tls": {
-        "enabled": true,
-        "server_name": "speedtestmark.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 06 - djkyc",
-      "server": "82.24.145.222",
+      "server": "82.41.162.98",
       "server_port": 443,
       "uuid": "c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd",
       "tls": {
@@ -94,7 +95,7 @@
         "server_name": "e842det.lv1.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -104,8 +105,20 @@
       }
     },
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇱🇻 拉脱维亚 (Latvia) 07 - djkyc",
+      "server": "104.165.205.42",
+      "server_port": 8443,
+      "password": "54d2f622-fd71-4f5f-8813-832b68f4ca3b",
+      "tls": {
+        "enabled": true,
+        "server_name": "speedtestmark.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 (Latvia) 08 - djkyc",
       "server": "45.38.143.210",
       "server_port": 30584,
       "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393",
@@ -114,7 +127,7 @@
         "server_name": "m.vk.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -134,7 +147,8 @@
         "🇱🇻 拉脱维亚 (Latvia) 04 - djkyc",
         "🇱🇻 拉脱维亚 (Latvia) 05 - djkyc",
         "🇱🇻 拉脱维亚 (Latvia) 06 - djkyc",
-        "🇱🇻 拉脱维亚 (Latvia) 07 - djkyc"
+        "🇱🇻 拉脱维亚 (Latvia) 07 - djkyc",
+        "🇱🇻 拉脱维亚 (Latvia) 08 - djkyc"
       ]
     },
     {
@@ -147,7 +161,8 @@
         "🇱🇻 拉脱维亚 (Latvia) 04 - djkyc",
         "🇱🇻 拉脱维亚 (Latvia) 05 - djkyc",
         "🇱🇻 拉脱维亚 (Latvia) 06 - djkyc",
-        "🇱🇻 拉脱维亚 (Latvia) 07 - djkyc"
+        "🇱🇻 拉脱维亚 (Latvia) 07 - djkyc",
+        "🇱🇻 拉脱维亚 (Latvia) 08 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

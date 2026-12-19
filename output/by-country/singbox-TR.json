@@ -12,16 +12,8 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 (Turkey) 02 - djkyc",
-      "server": "206.1.103.76",
-      "server_port": 1080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "wApgECv9idx-VpJcR6PbcQ"
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 (Turkey) 03 - djkyc",
+      "tag": "🇹🇷 土耳其 (Turkey) 02 - djkyc",
       "server": "168.222.66.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -31,7 +23,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -41,8 +33,29 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 (Turkey) 03 - djkyc",
+      "server": "206.1.103.76",
+      "server_port": 1080,
+      "method": "chacha20-ietf-poly1305",
+      "password": "wApgECv9idx-VpJcR6PbcQ"
+    },
+    {
+      "type": "vmess",
       "tag": "🇹🇷 土耳其 (Turkey) 04 - djkyc",
+      "server": "168.222.66.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 (Turkey) 05 - djkyc",
       "server": "188.132.174.106",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -52,7 +65,7 @@
         "server_name": "6eceedt.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -63,7 +76,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇷 土耳其 (Turkey) 05 - djkyc",
+      "tag": "🇹🇷 土耳其 (Turkey) 06 - djkyc",
       "server": "168.222.66.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -83,7 +96,8 @@
         "🇹🇷 土耳其 (Turkey) 02 - djkyc",
         "🇹🇷 土耳其 (Turkey) 03 - djkyc",
         "🇹🇷 土耳其 (Turkey) 04 - djkyc",
-        "🇹🇷 土耳其 (Turkey) 05 - djkyc"
+        "🇹🇷 土耳其 (Turkey) 05 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 06 - djkyc"
       ]
     },
     {
@@ -94,7 +108,8 @@
         "🇹🇷 土耳其 (Turkey) 02 - djkyc",
         "🇹🇷 土耳其 (Turkey) 03 - djkyc",
         "🇹🇷 土耳其 (Turkey) 04 - djkyc",
-        "🇹🇷 土耳其 (Turkey) 05 - djkyc"
+        "🇹🇷 土耳其 (Turkey) 05 - djkyc",
+        "🇹🇷 土耳其 (Turkey) 06 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

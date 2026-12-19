@@ -4,7 +4,15 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - djkyc
+- name: 🇬🇧 英国 (United Kingdom) 01 (移动家宽) - djkyc
+  server: 86.53.183.165
+  port: 2053
+  udp: true
+  type: trojan
+  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
+  sni: bing.com
+  skip-cert-verify: true
+- name: 🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - djkyc
   server: 87.82.61.106
   port: 52014
   udp: true
@@ -16,18 +24,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: random
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - djkyc
+  - 🇬🇧 英国 (United Kingdom) 01 (移动家宽) - djkyc
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - djkyc
+  - 🇬🇧 英国 (United Kingdom) 01 (移动家宽) - djkyc
+  - 🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - djkyc
 rules:
 - MATCH,PROXIES
