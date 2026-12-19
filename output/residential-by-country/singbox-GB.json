@@ -4,20 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "trojan",
-      "tag": "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - djkyc",
-      "server": "86.53.183.165",
-      "server_port": 2053,
-      "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - djkyc",
+      "tag": "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - djkyc",
       "server": "87.82.61.106",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -27,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -41,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - djkyc",
-        "🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - djkyc"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - djkyc"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇬🇧 英国 (United Kingdom) 01 (移动家宽) - djkyc",
-        "🇬🇧 英国 (United Kingdom) 02 (家宽) R64 - djkyc"
+        "🇬🇧 英国 (United Kingdom) 01 (家宽) R64 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,25 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇴 MO 01 - djkyc
-  server: gzcmtj.alibabaapi6.com
-  port: 33028
+- name: 🇨🇳 CN 01 - djkyc
+  server: dog-hk.kunlun01dns.com
+  port: 21020
   udp: true
-  type: trojan
-  password: 847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1
-  sni: bing.com
-  skip-cert-verify: true
+  type: vmess
+  uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇴 MO 01 - djkyc
+  - 🇨🇳 CN 01 - djkyc
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇴 MO 01 - djkyc
+  - 🇨🇳 CN 01 - djkyc
 rules:
 - MATCH,PROXIES

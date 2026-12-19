@@ -43,20 +43,6 @@
       "tag": "🇹🇭 泰国 (Thailand) 04 - djkyc",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay",
-        "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 05 - djkyc",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
       "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
       "transport": {
         "type": "ws",
@@ -68,7 +54,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 (Thailand) 06 - djkyc",
+      "tag": "🇹🇭 泰国 (Thailand) 05 - djkyc",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
       "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
@@ -81,15 +67,17 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 (Thailand) 07 - djkyc",
-      "server": "8.213.215.69",
-      "server_port": 53612,
-      "uuid": "7128f6c8-785b-4b6e-ea19-c54334e36341",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇹🇭 泰国 (Thailand) 06 - djkyc",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
       "transport": {
         "type": "ws",
-        "path": "/111"
+        "path": "/yay",
+        "headers": {
+          "Host": "d37bawnvqx75hf.cloudfront.net"
+        }
       }
     },
     {
@@ -102,8 +90,7 @@
         "🇹🇭 泰国 (Thailand) 03 - djkyc",
         "🇹🇭 泰国 (Thailand) 04 - djkyc",
         "🇹🇭 泰国 (Thailand) 05 - djkyc",
-        "🇹🇭 泰国 (Thailand) 06 - djkyc",
-        "🇹🇭 泰国 (Thailand) 07 - djkyc"
+        "🇹🇭 泰国 (Thailand) 06 - djkyc"
       ]
     },
     {
@@ -115,8 +102,7 @@
         "🇹🇭 泰国 (Thailand) 03 - djkyc",
         "🇹🇭 泰国 (Thailand) 04 - djkyc",
         "🇹🇭 泰国 (Thailand) 05 - djkyc",
-        "🇹🇭 泰国 (Thailand) 06 - djkyc",
-        "🇹🇭 泰国 (Thailand) 07 - djkyc"
+        "🇹🇭 泰国 (Thailand) 06 - djkyc"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
